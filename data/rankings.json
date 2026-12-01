@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T17:36:43+09:00",
+  "generated_at": "2026-12-01T11:27:04+09:00",
   "source": "UFC 공식 미디어 랭킹 · Meta 랭킹",
   "source_url": "https://www.ufc.com/rankings",
   "division_count": 11,
@@ -19,16 +19,6 @@
       },
       "ranked": [
         {
-          "name": "Alexandre Pantoja",
-          "ufc_url": "https://www.ufc.com/athlete/alexandre-pantoja",
-          "rank": 1,
-          "fighter_id": "alexandre-pantoja",
-          "name_ko": "알렉산드레 판토자",
-          "record": "30승 7패",
-          "country": "Brazil",
-          "country_ko": "브라질"
-        },
-        {
           "name": "Manel Kape",
           "ufc_url": "https://www.ufc.com/athlete/manel-kape",
           "rank": 1,
@@ -37,6 +27,16 @@
           "record": "23승 7패",
           "country": "Portugal",
           "country_ko": "포르투갈"
+        },
+        {
+          "name": "Alexandre Pantoja",
+          "ufc_url": "https://www.ufc.com/athlete/alexandre-pantoja",
+          "rank": 1,
+          "fighter_id": "alexandre-pantoja",
+          "name_ko": "알렉산드레 판토자",
+          "record": "30승 7패",
+          "country": "Brazil",
+          "country_ko": "브라질"
         },
         {
           "name": "Brandon Royval",
@@ -175,7 +175,7 @@
       "wc_en": "Bantamweight",
       "champion": {
         "name": "Petr Yan",
-        "ufc_url": "https://www.ufc.com/athlete/petr-yan",
+        "ufc_url": "https://www.ufc.com/index%2ephp/athlete/petr-yan",
         "fighter_id": "petr-yan",
         "name_ko": "페트르 얀",
         "record": "21승 5패",
@@ -294,16 +294,6 @@
           "country_ko": "에콰도르"
         },
         {
-          "name": "Deiveson Figueiredo",
-          "ufc_url": "https://www.ufc.com/athlete/deiveson-figueiredo",
-          "rank": 12,
-          "fighter_id": "deiveson-figueiredo",
-          "name_ko": "데이베손 피게이레두",
-          "record": "25승 8패 1무",
-          "country": "Brazil",
-          "country_ko": "브라질"
-        },
-        {
           "name": "Marcus McGhee",
           "ufc_url": "https://www.ufc.com/athlete/marcus-mcghee",
           "rank": 12,
@@ -312,6 +302,16 @@
           "record": "12승 2패",
           "country": "United States",
           "country_ko": "미국"
+        },
+        {
+          "name": "Deiveson Figueiredo",
+          "ufc_url": "https://www.ufc.com/index%2ephp/athlete/deiveson-figueiredo",
+          "rank": 12,
+          "fighter_id": "deiveson-figueiredo",
+          "name_ko": "데이베손 피게이레두",
+          "record": "25승 8패 1무",
+          "country": "Brazil",
+          "country_ko": "브라질"
         },
         {
           "name": "Raoni Barcelos",
@@ -349,16 +349,6 @@
       },
       "ranked": [
         {
-          "name": "Diego Lopes",
-          "ufc_url": "https://www.ufc.com/athlete/diego-lopes",
-          "rank": 1,
-          "fighter_id": "diego-lopes",
-          "name_ko": "디에고 로페스",
-          "record": "28승 8패",
-          "country": "Brazil",
-          "country_ko": "브라질"
-        },
-        {
           "name": "Movsar Evloev",
           "ufc_url": "https://www.ufc.com/athlete/movsar-evloev",
           "rank": 1,
@@ -367,6 +357,16 @@
           "record": "20승 1패",
           "country": "Russia",
           "country_ko": "러시아"
+        },
+        {
+          "name": "Diego Lopes",
+          "ufc_url": "https://www.ufc.com/athlete/diego-lopes",
+          "rank": 1,
+          "fighter_id": "diego-lopes",
+          "name_ko": "디에고 로페스",
+          "record": "28승 8패",
+          "country": "Brazil",
+          "country_ko": "브라질"
         },
         {
           "name": "Lerone Murphy",
@@ -1255,7 +1255,7 @@
         },
         {
           "name": "Vitor Petrino",
-          "ufc_url": "https://www.ufc.com/athlete/vitor-petrino",
+          "ufc_url": "https://www.ufc.com/index%2ephp/athlete/vitor-petrino",
           "rank": 9,
           "fighter_id": "vitor-petrino",
           "name_ko": "비토르 페트리노",
@@ -1505,7 +1505,7 @@
       "ranked": [
         {
           "name": "Valentina Shevchenko",
-          "ufc_url": "https://www.ufc.com/athlete/valentina-shevchenko",
+          "ufc_url": "https://www.ufc.com/index%2ephp/athlete/valentina-shevchenko",
           "rank": 1,
           "fighter_id": "valentina-shevchenko",
           "name_ko": "발렌티나 셰브첸코",
@@ -1838,16 +1838,6 @@
           },
           "ranked": [
             {
-              "name": "Alexandre Pantoja",
-              "ufc_url": "https://www.ufc.com/athlete/alexandre-pantoja",
-              "rank": 1,
-              "fighter_id": "alexandre-pantoja",
-              "name_ko": "알렉산드레 판토자",
-              "record": "30승 7패",
-              "country": "Brazil",
-              "country_ko": "브라질"
-            },
-            {
               "name": "Manel Kape",
               "ufc_url": "https://www.ufc.com/athlete/manel-kape",
               "rank": 1,
@@ -1856,6 +1846,16 @@
               "record": "23승 7패",
               "country": "Portugal",
               "country_ko": "포르투갈"
+            },
+            {
+              "name": "Alexandre Pantoja",
+              "ufc_url": "https://www.ufc.com/athlete/alexandre-pantoja",
+              "rank": 1,
+              "fighter_id": "alexandre-pantoja",
+              "name_ko": "알렉산드레 판토자",
+              "record": "30승 7패",
+              "country": "Brazil",
+              "country_ko": "브라질"
             },
             {
               "name": "Brandon Royval",
@@ -1994,7 +1994,7 @@
           "wc_en": "Bantamweight",
           "champion": {
             "name": "Petr Yan",
-            "ufc_url": "https://www.ufc.com/athlete/petr-yan",
+            "ufc_url": "https://www.ufc.com/index%2ephp/athlete/petr-yan",
             "fighter_id": "petr-yan",
             "name_ko": "페트르 얀",
             "record": "21승 5패",
@@ -2113,16 +2113,6 @@
               "country_ko": "에콰도르"
             },
             {
-              "name": "Deiveson Figueiredo",
-              "ufc_url": "https://www.ufc.com/athlete/deiveson-figueiredo",
-              "rank": 12,
-              "fighter_id": "deiveson-figueiredo",
-              "name_ko": "데이베손 피게이레두",
-              "record": "25승 8패 1무",
-              "country": "Brazil",
-              "country_ko": "브라질"
-            },
-            {
               "name": "Marcus McGhee",
               "ufc_url": "https://www.ufc.com/athlete/marcus-mcghee",
               "rank": 12,
@@ -2131,6 +2121,16 @@
               "record": "12승 2패",
               "country": "United States",
               "country_ko": "미국"
+            },
+            {
+              "name": "Deiveson Figueiredo",
+              "ufc_url": "https://www.ufc.com/index%2ephp/athlete/deiveson-figueiredo",
+              "rank": 12,
+              "fighter_id": "deiveson-figueiredo",
+              "name_ko": "데이베손 피게이레두",
+              "record": "25승 8패 1무",
+              "country": "Brazil",
+              "country_ko": "브라질"
             },
             {
               "name": "Raoni Barcelos",
@@ -2168,16 +2168,6 @@
           },
           "ranked": [
             {
-              "name": "Diego Lopes",
-              "ufc_url": "https://www.ufc.com/athlete/diego-lopes",
-              "rank": 1,
-              "fighter_id": "diego-lopes",
-              "name_ko": "디에고 로페스",
-              "record": "28승 8패",
-              "country": "Brazil",
-              "country_ko": "브라질"
-            },
-            {
               "name": "Movsar Evloev",
               "ufc_url": "https://www.ufc.com/athlete/movsar-evloev",
               "rank": 1,
@@ -2186,6 +2176,16 @@
               "record": "20승 1패",
               "country": "Russia",
               "country_ko": "러시아"
+            },
+            {
+              "name": "Diego Lopes",
+              "ufc_url": "https://www.ufc.com/athlete/diego-lopes",
+              "rank": 1,
+              "fighter_id": "diego-lopes",
+              "name_ko": "디에고 로페스",
+              "record": "28승 8패",
+              "country": "Brazil",
+              "country_ko": "브라질"
             },
             {
               "name": "Lerone Murphy",
@@ -3074,7 +3074,7 @@
             },
             {
               "name": "Vitor Petrino",
-              "ufc_url": "https://www.ufc.com/athlete/vitor-petrino",
+              "ufc_url": "https://www.ufc.com/index%2ephp/athlete/vitor-petrino",
               "rank": 9,
               "fighter_id": "vitor-petrino",
               "name_ko": "비토르 페트리노",
@@ -3324,7 +3324,7 @@
           "ranked": [
             {
               "name": "Valentina Shevchenko",
-              "ufc_url": "https://www.ufc.com/athlete/valentina-shevchenko",
+              "ufc_url": "https://www.ufc.com/index%2ephp/athlete/valentina-shevchenko",
               "rank": 1,
               "fighter_id": "valentina-shevchenko",
               "name_ko": "발렌티나 셰브첸코",
@@ -3699,7 +3699,7 @@
             },
             {
               "name": "Lone’er Kavanagh",
-              "ufc_url": "https://www.ufc.com/athlete/loneer-kavanagh",
+              "ufc_url": "https://www.ufc.com/index%2ephp/athlete/loneer-kavanagh",
               "rank": 5,
               "fighter_id": "lone-er-kavanagh",
               "name_ko": "로니어 카바나",
@@ -4154,7 +4154,7 @@
           "ranked": [
             {
               "name": "Ilia Topuria",
-              "ufc_url": "https://www.ufc.com/athlete/ilia-topuria",
+              "ufc_url": "https://www.ufc.com/index%2ephp/athlete/ilia-topuria",
               "rank": 1,
               "fighter_id": "ilia-topuria",
               "name_ko": "일리아 토푸리아",
@@ -4894,7 +4894,7 @@
             },
             {
               "name": "Vitor Petrino",
-              "ufc_url": "https://www.ufc.com/athlete/vitor-petrino",
+              "ufc_url": "https://www.ufc.com/index%2ephp/athlete/vitor-petrino",
               "rank": 9,
               "fighter_id": "vitor-petrino",
               "name_ko": "비토르 페트리노",
