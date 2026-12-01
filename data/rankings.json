@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T11:27:04+09:00",
+  "generated_at": "2026-12-01T18:42:53+09:00",
   "source": "UFC 공식 미디어 랭킹 · Meta 랭킹",
   "source_url": "https://www.ufc.com/rankings",
   "division_count": 11,
@@ -794,7 +794,7 @@
           "rank": 12,
           "fighter_id": "yaroslav-amosov",
           "name_ko": "야로슬라프 아모소프",
-          "record": "29승 1패",
+          "record": "30승 1패",
           "country": "Ukraine",
           "country_ko": "Ukraine"
         },
@@ -2613,7 +2613,7 @@
               "rank": 12,
               "fighter_id": "yaroslav-amosov",
               "name_ko": "야로슬라프 아모소프",
-              "record": "29승 1패",
+              "record": "30승 1패",
               "country": "Ukraine",
               "country_ko": "Ukraine"
             },
@@ -4453,7 +4453,7 @@
               "rank": 14,
               "fighter_id": "yaroslav-amosov",
               "name_ko": "야로슬라프 아모소프",
-              "record": "29승 1패",
+              "record": "30승 1패",
               "country": "Ukraine",
               "country_ko": "Ukraine"
             },
