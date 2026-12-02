@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T11:53:39+09:00",
+  "generated_at": "2026-12-03T01:34:43+09:00",
   "source": "UFC 공식 미디어 랭킹 · Meta 랭킹",
   "source_url": "https://www.ufc.com/rankings",
   "division_count": 11,
@@ -4069,7 +4069,7 @@
             },
             {
               "name": "Youssef Zalal",
-              "ufc_url": "https://www.ufc.com/athlete/youssef-zalal",
+              "ufc_url": "https://www.ufc.com/index%2ephp/athlete/youssef-zalal",
               "rank": 9,
               "fighter_id": "youssef-zalal",
               "name_ko": "유세프 잘랄",
