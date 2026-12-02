@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T18:42:53+09:00",
+  "generated_at": "2026-12-02T11:53:39+09:00",
   "source": "UFC 공식 미디어 랭킹 · Meta 랭킹",
   "source_url": "https://www.ufc.com/rankings",
   "division_count": 11,
@@ -175,7 +175,7 @@
       "wc_en": "Bantamweight",
       "champion": {
         "name": "Petr Yan",
-        "ufc_url": "https://www.ufc.com/index%2ephp/athlete/petr-yan",
+        "ufc_url": "https://www.ufc.com/athlete/petr-yan",
         "fighter_id": "petr-yan",
         "name_ko": "페트르 얀",
         "record": "21승 5패",
@@ -305,7 +305,7 @@
         },
         {
           "name": "Deiveson Figueiredo",
-          "ufc_url": "https://www.ufc.com/index%2ephp/athlete/deiveson-figueiredo",
+          "ufc_url": "https://www.ufc.com/athlete/deiveson-figueiredo",
           "rank": 12,
           "fighter_id": "deiveson-figueiredo",
           "name_ko": "데이베손 피게이레두",
@@ -1255,7 +1255,7 @@
         },
         {
           "name": "Vitor Petrino",
-          "ufc_url": "https://www.ufc.com/index%2ephp/athlete/vitor-petrino",
+          "ufc_url": "https://www.ufc.com/athlete/vitor-petrino",
           "rank": 9,
           "fighter_id": "vitor-petrino",
           "name_ko": "비토르 페트리노",
@@ -1505,7 +1505,7 @@
       "ranked": [
         {
           "name": "Valentina Shevchenko",
-          "ufc_url": "https://www.ufc.com/index%2ephp/athlete/valentina-shevchenko",
+          "ufc_url": "https://www.ufc.com/athlete/valentina-shevchenko",
           "rank": 1,
           "fighter_id": "valentina-shevchenko",
           "name_ko": "발렌티나 셰브첸코",
@@ -1994,7 +1994,7 @@
           "wc_en": "Bantamweight",
           "champion": {
             "name": "Petr Yan",
-            "ufc_url": "https://www.ufc.com/index%2ephp/athlete/petr-yan",
+            "ufc_url": "https://www.ufc.com/athlete/petr-yan",
             "fighter_id": "petr-yan",
             "name_ko": "페트르 얀",
             "record": "21승 5패",
@@ -2124,7 +2124,7 @@
             },
             {
               "name": "Deiveson Figueiredo",
-              "ufc_url": "https://www.ufc.com/index%2ephp/athlete/deiveson-figueiredo",
+              "ufc_url": "https://www.ufc.com/athlete/deiveson-figueiredo",
               "rank": 12,
               "fighter_id": "deiveson-figueiredo",
               "name_ko": "데이베손 피게이레두",
@@ -3074,7 +3074,7 @@
             },
             {
               "name": "Vitor Petrino",
-              "ufc_url": "https://www.ufc.com/index%2ephp/athlete/vitor-petrino",
+              "ufc_url": "https://www.ufc.com/athlete/vitor-petrino",
               "rank": 9,
               "fighter_id": "vitor-petrino",
               "name_ko": "비토르 페트리노",
@@ -3324,7 +3324,7 @@
           "ranked": [
             {
               "name": "Valentina Shevchenko",
-              "ufc_url": "https://www.ufc.com/index%2ephp/athlete/valentina-shevchenko",
+              "ufc_url": "https://www.ufc.com/athlete/valentina-shevchenko",
               "rank": 1,
               "fighter_id": "valentina-shevchenko",
               "name_ko": "발렌티나 셰브첸코",
@@ -3699,7 +3699,7 @@
             },
             {
               "name": "Lone’er Kavanagh",
-              "ufc_url": "https://www.ufc.com/index%2ephp/athlete/loneer-kavanagh",
+              "ufc_url": "https://www.ufc.com/athlete/loneer-kavanagh",
               "rank": 5,
               "fighter_id": "lone-er-kavanagh",
               "name_ko": "로니어 카바나",
@@ -4154,7 +4154,7 @@
           "ranked": [
             {
               "name": "Ilia Topuria",
-              "ufc_url": "https://www.ufc.com/index%2ephp/athlete/ilia-topuria",
+              "ufc_url": "https://www.ufc.com/athlete/ilia-topuria",
               "rank": 1,
               "fighter_id": "ilia-topuria",
               "name_ko": "일리아 토푸리아",
@@ -4894,7 +4894,7 @@
             },
             {
               "name": "Vitor Petrino",
-              "ufc_url": "https://www.ufc.com/index%2ephp/athlete/vitor-petrino",
+              "ufc_url": "https://www.ufc.com/athlete/vitor-petrino",
               "rank": 9,
               "fighter_id": "vitor-petrino",
               "name_ko": "비토르 페트리노",
