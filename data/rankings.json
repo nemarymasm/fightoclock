@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T19:30:33+09:00",
+  "generated_at": "2026-12-05T05:57:06+09:00",
   "source": "UFC 공식 미디어 랭킹 · Meta 랭킹",
   "source_url": "https://www.ufc.com/rankings",
   "division_count": 11,
@@ -957,11 +957,11 @@
           "name": "Abus Magomedov",
           "ufc_url": "https://www.ufc.com/athlete/abus-magomedov",
           "rank": 12,
-          "fighter_id": "abusupiyan-magomedov",
+          "fighter_id": "abus-magomedov",
           "name_ko": "아부스 마고메도프",
           "record": "30승 7패 1무",
-          "country": "Germany",
-          "country_ko": "독일"
+          "country": "",
+          "country_ko": ""
         },
         {
           "name": "Bo Nickal",
@@ -2776,11 +2776,11 @@
               "name": "Abus Magomedov",
               "ufc_url": "https://www.ufc.com/athlete/abus-magomedov",
               "rank": 12,
-              "fighter_id": "abusupiyan-magomedov",
+              "fighter_id": "abus-magomedov",
               "name_ko": "아부스 마고메도프",
               "record": "30승 7패 1무",
-              "country": "Germany",
-              "country_ko": "독일"
+              "country": "",
+              "country_ko": ""
             },
             {
               "name": "Bo Nickal",
