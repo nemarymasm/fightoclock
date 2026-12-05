@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T16:58:03+09:00",
+  "generated_at": "2026-12-06T05:38:47+09:00",
   "source": "UFC 공식 미디어 랭킹 · Meta 랭킹",
   "source_url": "https://www.ufc.com/rankings",
   "division_count": 11,
@@ -129,16 +129,6 @@
           "country_ko": ""
         },
         {
-          "name": "Steve Erceg",
-          "ufc_url": "https://www.ufc.com/athlete/steve-erceg",
-          "rank": 12,
-          "fighter_id": "steve-erceg",
-          "name_ko": "스티브 얼섹",
-          "record": "14승 5패",
-          "country": "Australia",
-          "country_ko": "호주"
-        },
-        {
           "name": "Sumudaerji",
           "ufc_url": "https://www.ufc.com/athlete/su-mudaerji",
           "rank": 12,
@@ -147,6 +137,16 @@
           "record": "20승 7패",
           "country": "China",
           "country_ko": "중국"
+        },
+        {
+          "name": "Steve Erceg",
+          "ufc_url": "https://www.ufc.com/athlete/steve-erceg",
+          "rank": 12,
+          "fighter_id": "steve-erceg",
+          "name_ko": "스티브 얼섹",
+          "record": "14승 5패",
+          "country": "Australia",
+          "country_ko": "호주"
         },
         {
           "name": "Charles Johnson",
@@ -294,16 +294,6 @@
           "country_ko": "에콰도르"
         },
         {
-          "name": "Marcus McGhee",
-          "ufc_url": "https://www.ufc.com/athlete/marcus-mcghee",
-          "rank": 12,
-          "fighter_id": "marcus-mcghee",
-          "name_ko": "마커스 맥기",
-          "record": "12승 2패",
-          "country": "United States",
-          "country_ko": "미국"
-        },
-        {
           "name": "Deiveson Figueiredo",
           "ufc_url": "https://www.ufc.com/athlete/deiveson-figueiredo",
           "rank": 12,
@@ -312,6 +302,16 @@
           "record": "25승 8패 1무",
           "country": "Brazil",
           "country_ko": "브라질"
+        },
+        {
+          "name": "Marcus McGhee",
+          "ufc_url": "https://www.ufc.com/athlete/marcus-mcghee",
+          "rank": 12,
+          "fighter_id": "marcus-mcghee",
+          "name_ko": "마커스 맥기",
+          "record": "12승 2패",
+          "country": "United States",
+          "country_ko": "미국"
         },
         {
           "name": "Raoni Barcelos",
@@ -349,16 +349,6 @@
       },
       "ranked": [
         {
-          "name": "Movsar Evloev",
-          "ufc_url": "https://www.ufc.com/athlete/movsar-evloev",
-          "rank": 1,
-          "fighter_id": "movsar-evloev",
-          "name_ko": "모브사르 에블로예프",
-          "record": "20승 1패",
-          "country": "Russia",
-          "country_ko": "러시아"
-        },
-        {
           "name": "Diego Lopes",
           "ufc_url": "https://www.ufc.com/athlete/diego-lopes",
           "rank": 1,
@@ -367,6 +357,16 @@
           "record": "28승 8패",
           "country": "Brazil",
           "country_ko": "브라질"
+        },
+        {
+          "name": "Movsar Evloev",
+          "ufc_url": "https://www.ufc.com/athlete/movsar-evloev",
+          "rank": 1,
+          "fighter_id": "movsar-evloev",
+          "name_ko": "모브사르 에블로예프",
+          "record": "20승 1패",
+          "country": "Russia",
+          "country_ko": "러시아"
         },
         {
           "name": "Lerone Murphy",
@@ -1679,16 +1679,6 @@
           "country_ko": ""
         },
         {
-          "name": "Julianna Peña",
-          "ufc_url": "https://www.ufc.com/athlete/julianna-pena",
-          "rank": 2,
-          "fighter_id": "julianna-pe-a",
-          "name_ko": "줄리아나 페냐",
-          "record": "13승 6패",
-          "country": "United States",
-          "country_ko": "미국"
-        },
-        {
           "name": "Joselyne Edwards",
           "ufc_url": "https://www.ufc.com/athlete/joselyne-edwards",
           "rank": 2,
@@ -1697,6 +1687,16 @@
           "record": "18승 6패",
           "country": "Panama",
           "country_ko": "Panama"
+        },
+        {
+          "name": "Julianna Peña",
+          "ufc_url": "https://www.ufc.com/athlete/julianna-pena",
+          "rank": 2,
+          "fighter_id": "julianna-pe-a",
+          "name_ko": "줄리아나 페냐",
+          "record": "13승 6패",
+          "country": "United States",
+          "country_ko": "미국"
         },
         {
           "name": "Ailin Perez",
@@ -1948,16 +1948,6 @@
               "country_ko": ""
             },
             {
-              "name": "Steve Erceg",
-              "ufc_url": "https://www.ufc.com/athlete/steve-erceg",
-              "rank": 12,
-              "fighter_id": "steve-erceg",
-              "name_ko": "스티브 얼섹",
-              "record": "14승 5패",
-              "country": "Australia",
-              "country_ko": "호주"
-            },
-            {
               "name": "Sumudaerji",
               "ufc_url": "https://www.ufc.com/athlete/su-mudaerji",
               "rank": 12,
@@ -1966,6 +1956,16 @@
               "record": "20승 7패",
               "country": "China",
               "country_ko": "중국"
+            },
+            {
+              "name": "Steve Erceg",
+              "ufc_url": "https://www.ufc.com/athlete/steve-erceg",
+              "rank": 12,
+              "fighter_id": "steve-erceg",
+              "name_ko": "스티브 얼섹",
+              "record": "14승 5패",
+              "country": "Australia",
+              "country_ko": "호주"
             },
             {
               "name": "Charles Johnson",
@@ -2113,16 +2113,6 @@
               "country_ko": "에콰도르"
             },
             {
-              "name": "Marcus McGhee",
-              "ufc_url": "https://www.ufc.com/athlete/marcus-mcghee",
-              "rank": 12,
-              "fighter_id": "marcus-mcghee",
-              "name_ko": "마커스 맥기",
-              "record": "12승 2패",
-              "country": "United States",
-              "country_ko": "미국"
-            },
-            {
               "name": "Deiveson Figueiredo",
               "ufc_url": "https://www.ufc.com/athlete/deiveson-figueiredo",
               "rank": 12,
@@ -2131,6 +2121,16 @@
               "record": "25승 8패 1무",
               "country": "Brazil",
               "country_ko": "브라질"
+            },
+            {
+              "name": "Marcus McGhee",
+              "ufc_url": "https://www.ufc.com/athlete/marcus-mcghee",
+              "rank": 12,
+              "fighter_id": "marcus-mcghee",
+              "name_ko": "마커스 맥기",
+              "record": "12승 2패",
+              "country": "United States",
+              "country_ko": "미국"
             },
             {
               "name": "Raoni Barcelos",
@@ -2168,16 +2168,6 @@
           },
           "ranked": [
             {
-              "name": "Movsar Evloev",
-              "ufc_url": "https://www.ufc.com/athlete/movsar-evloev",
-              "rank": 1,
-              "fighter_id": "movsar-evloev",
-              "name_ko": "모브사르 에블로예프",
-              "record": "20승 1패",
-              "country": "Russia",
-              "country_ko": "러시아"
-            },
-            {
               "name": "Diego Lopes",
               "ufc_url": "https://www.ufc.com/athlete/diego-lopes",
               "rank": 1,
@@ -2186,6 +2176,16 @@
               "record": "28승 8패",
               "country": "Brazil",
               "country_ko": "브라질"
+            },
+            {
+              "name": "Movsar Evloev",
+              "ufc_url": "https://www.ufc.com/athlete/movsar-evloev",
+              "rank": 1,
+              "fighter_id": "movsar-evloev",
+              "name_ko": "모브사르 에블로예프",
+              "record": "20승 1패",
+              "country": "Russia",
+              "country_ko": "러시아"
             },
             {
               "name": "Lerone Murphy",
@@ -3498,16 +3498,6 @@
               "country_ko": ""
             },
             {
-              "name": "Julianna Peña",
-              "ufc_url": "https://www.ufc.com/athlete/julianna-pena",
-              "rank": 2,
-              "fighter_id": "julianna-pe-a",
-              "name_ko": "줄리아나 페냐",
-              "record": "13승 6패",
-              "country": "United States",
-              "country_ko": "미국"
-            },
-            {
               "name": "Joselyne Edwards",
               "ufc_url": "https://www.ufc.com/athlete/joselyne-edwards",
               "rank": 2,
@@ -3516,6 +3506,16 @@
               "record": "18승 6패",
               "country": "Panama",
               "country_ko": "Panama"
+            },
+            {
+              "name": "Julianna Peña",
+              "ufc_url": "https://www.ufc.com/athlete/julianna-pena",
+              "rank": 2,
+              "fighter_id": "julianna-pe-a",
+              "name_ko": "줄리아나 페냐",
+              "record": "13승 6패",
+              "country": "United States",
+              "country_ko": "미국"
             },
             {
               "name": "Ailin Perez",
