@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T17:27:55+09:00",
+  "generated_at": "2026-12-08T11:14:08+09:00",
   "source": "UFC 공식 일정·대진·결과 / 장애 시 Wikipedia",
   "translations_applied": true,
   "event_count": 8,
@@ -67,6 +67,22 @@
           "weight_ko": "Flyweight Bout"
         },
         {
+          "weight": "Catchweight Bout",
+          "fighter_a": "King Green",
+          "fighter_b": "Jared Gordon",
+          "winner": null,
+          "fighter_a_ufc_url": "https://www.ufc.com/athlete/king-green",
+          "fighter_a_photo": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-10/GREEN_KING_L_10-03.png?itok=eq_58ylU",
+          "fighter_b_ufc_url": "https://www.ufc.com/athlete/jared-gordon",
+          "fighter_b_photo": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-05/GORDON_JARED_R_05-09.png?itok=lo5-sjLn",
+          "method": "",
+          "round": "",
+          "time": "",
+          "fighter_a_ko": "킹 그린",
+          "fighter_b_ko": "Jared Gordon",
+          "weight_ko": "Catchweight Bout"
+        },
+        {
           "weight": "Light Heavyweight Bout",
           "fighter_a": "Damian Pinas",
           "fighter_b": "Chris Ewert",
@@ -81,7 +97,9 @@
           "fighter_a_ko": "다미안 피나스",
           "fighter_b_ko": "Chris Ewert",
           "weight_ko": "Light Heavyweight Bout"
-        },
+        }
+      ],
+      "prelims": [
         {
           "weight": "Bantamweight Bout",
           "fighter_a": "Kyler Phillips",
@@ -97,9 +115,7 @@
           "fighter_a_ko": "Kyler Phillips",
           "fighter_b_ko": "Ethyn Ewing",
           "weight_ko": "Bantamweight Bout"
-        }
-      ],
-      "prelims": [
+        },
         {
           "weight": "Lightweight Bout",
           "fighter_a": "Chase Hooper",
@@ -144,7 +160,6 @@
           "method": "",
           "round": "",
           "time": "",
-          "card_section": "early_prelims",
           "fighter_a_ko": "Quentin Pasley",
           "fighter_b_ko": "주니어 타파",
           "weight_ko": "Light Heavyweight Bout"
@@ -184,6 +199,23 @@
           "weight_ko": "Featherweight Bout"
         },
         {
+          "weight": "Women's Strawweight Bout",
+          "fighter_a": "Angela Hill",
+          "fighter_b": "Shanelle Dyer",
+          "winner": null,
+          "fighter_a_ufc_url": "https://www.ufc.com/athlete/angela-hill",
+          "fighter_a_photo": "https://ufc.com/images/styles/event_fight_card_upper_body_of_standing_athlete/s3/2026-05/HILL_ANGELA_L_05-30.png?itok=yWTz2auw",
+          "fighter_b_ufc_url": "https://www.ufc.com/athlete/shanelle-dyer",
+          "fighter_b_photo": "/themes/custom/ufc/assets/img/silhouette-headshot-female.png",
+          "method": "",
+          "round": "",
+          "time": "",
+          "card_section": "early_prelims",
+          "fighter_a_ko": "안젤라 힐",
+          "fighter_b_ko": "샤넬 다이어",
+          "weight_ko": "Women's Strawweight Bout"
+        },
+        {
           "weight": "Flyweight Bout",
           "fighter_a": "Roque Conceicao",
           "fighter_b": "Nilson Rojas",
@@ -203,7 +235,7 @@
       ],
       "announced_card": [],
       "card_status": "announced",
-      "card_updated_at": "2026-12-07T17:27:55+09:00",
+      "card_updated_at": "2026-12-08T11:14:08+09:00",
       "name_ko": "UFC 335: 올리베이라 대 로페스",
       "venue_ko": "T-모바일 아레나",
       "location_ko": "미국 네바다 라스베이거스",
@@ -433,7 +465,7 @@
         }
       ],
       "card_status": "announced",
-      "card_updated_at": "2026-12-07T17:27:55+09:00",
+      "card_updated_at": "2026-12-08T11:14:08+09:00",
       "name_ko": "UFC Fight Night: 로드리게스 대 가르시아",
       "venue_ko": "American Airlines Center",
       "location_ko": "Dallas, TX United States",
@@ -631,7 +663,7 @@
         }
       ],
       "card_status": "announced",
-      "card_updated_at": "2026-12-07T17:27:55+09:00",
+      "card_updated_at": "2026-12-08T11:14:08+09:00",
       "name_ko": "UFC Fight Night: 브래디 대 본핌",
       "venue_ko": "메타 에이펙스",
       "location_ko": "미국 네바다 라스베이거스",
@@ -798,7 +830,7 @@
         }
       ],
       "card_status": "announced",
-      "card_updated_at": "2026-12-07T17:27:55+09:00",
+      "card_updated_at": "2026-12-08T11:14:08+09:00",
       "name_ko": "UFC 336: 반 대 캅",
       "venue_ko": "스코샤뱅크 아레나",
       "location_ko": "캐나다 온타리오 토론토",
@@ -900,7 +932,7 @@
         }
       ],
       "card_status": "announced",
-      "card_updated_at": "2026-12-07T17:27:55+09:00",
+      "card_updated_at": "2026-12-08T11:14:08+09:00",
       "name_ko": "UFC Fight Night: 살킬드 대 생드니",
       "venue_ko": "애프터페이 아레나",
       "location_ko": "호주 시드니 올림픽파크",
@@ -938,7 +970,7 @@
         }
       ],
       "card_status": "announced",
-      "card_updated_at": "2026-12-07T17:27:55+09:00",
+      "card_updated_at": "2026-12-08T11:14:08+09:00",
       "name_ko": "UFC Fight Night: 파이퍼 대 니컬",
       "venue_ko": "Rocket Arena",
       "location_ko": "Cleveland, OH United States",
@@ -959,7 +991,7 @@
       "prelims": [],
       "announced_card": [],
       "card_status": "to_be_announced",
-      "card_updated_at": "2026-12-07T17:27:55+09:00",
+      "card_updated_at": "2026-12-08T11:14:08+09:00",
       "name_ko": "UFC 337: 대진 미정",
       "venue_ko": "Kia Center",
       "location_ko": "Orlando, FL United States",
@@ -980,7 +1012,7 @@
       "prelims": [],
       "announced_card": [],
       "card_status": "to_be_announced",
-      "card_updated_at": "2026-12-07T17:27:55+09:00",
+      "card_updated_at": "2026-12-08T11:14:08+09:00",
       "name_ko": "UFC Fight Night: 대진 미정",
       "venue_ko": "메타 에이펙스",
       "location_ko": "미국 네바다 라스베이거스",
@@ -1230,7 +1262,7 @@
       ],
       "announced_card": [],
       "card_status": "announced",
-      "card_updated_at": "2026-12-07T17:27:55+09:00",
+      "card_updated_at": "2026-12-08T11:14:08+09:00",
       "name_ko": "UFC Fight Night: 아데산야 대 코필로프",
       "venue_ko": "The Venue",
       "location_ko": "Riyadh Saudi Arabia",
@@ -1445,7 +1477,7 @@
       ],
       "announced_card": [],
       "card_status": "announced",
-      "card_updated_at": "2026-12-07T17:27:55+09:00",
+      "card_updated_at": "2026-12-08T11:14:08+09:00",
       "name_ko": "UFC Fight Night: 프로하즈카 대 스털링",
       "venue_ko": "아브하 아레나",
       "location_ko": "카타르 도하",
@@ -1681,7 +1713,7 @@
       ],
       "announced_card": [],
       "card_status": "announced",
-      "card_updated_at": "2026-12-07T17:27:55+09:00",
+      "card_updated_at": "2026-12-08T11:14:08+09:00",
       "name_ko": "UFC 334: 가네 대 호킷",
       "venue_ko": "매디슨 스퀘어 가든",
       "location_ko": "미국 뉴욕",
@@ -1928,7 +1960,7 @@
       ],
       "announced_card": [],
       "card_status": "announced",
-      "card_updated_at": "2026-12-07T17:27:55+09:00",
+      "card_updated_at": "2026-12-08T11:14:08+09:00",
       "name_ko": "UFC Fight Night: 코르테스-아코스타 대 워커",
       "venue_ko": "메타 에이펙스",
       "location_ko": "미국 네바다 라스베이거스",
@@ -2143,7 +2175,7 @@
       ],
       "announced_card": [],
       "card_status": "announced",
-      "card_updated_at": "2026-12-07T17:27:55+09:00",
+      "card_updated_at": "2026-12-08T11:14:08+09:00",
       "name_ko": "UFC Fight Night: 모이카노 대 놀란",
       "venue_ko": "메타 에이펙스",
       "location_ko": "미국 네바다 라스베이거스",
@@ -2396,7 +2428,7 @@
       ],
       "announced_card": [],
       "card_status": "announced",
-      "card_updated_at": "2026-12-07T17:27:55+09:00",
+      "card_updated_at": "2026-12-08T11:14:08+09:00",
       "name_ko": "UFC 333: 볼카노프스키 대 에블로예프",
       "venue_ko": "에티하드 아레나",
       "location_ko": "아랍에미리트 아부다비",
@@ -2627,7 +2659,7 @@
       ],
       "announced_card": [],
       "card_status": "announced",
-      "card_updated_at": "2026-12-07T17:27:55+09:00",
+      "card_updated_at": "2026-12-08T11:14:08+09:00",
       "name_ko": "UFC Fight Night: 버클리 대 말롯",
       "venue_ko": "로저스 플레이스",
       "location_ko": "캐나다 앨버타 에드먼턴",
@@ -2842,7 +2874,7 @@
       ],
       "announced_card": [],
       "card_status": "announced",
-      "card_updated_at": "2026-12-07T17:27:55+09:00",
+      "card_updated_at": "2026-12-08T11:14:08+09:00",
       "name_ko": "UFC Fight Night: 앨런 대 던컨",
       "venue_ko": "메타 에이펙스",
       "location_ko": "미국 네바다 라스베이거스",
