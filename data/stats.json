@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T18:12:52+09:00",
+  "generated_at": "2026-12-11T19:48:31+09:00",
   "source": {
     "name": "UFC 공식 Record Book",
     "url": "https://statleaders.ufc.com/?fighter_status=0&lang=en",
@@ -32,7 +32,7 @@
           "fighter_id": "charles-oliveira",
           "value": "25",
           "athlete_url": "https://www.ufc.com/athlete/Charles-Oliveira",
-          "photo_url": "https://azuswufclivepubstorstd.blob.core.windows.net/public-files/876a16e2-3e7c-42c1-81ed-b45569a8519d/OLIVEIRA_CHARLES_BMFMOCK.png"
+          "photo_url": "https://azuswufclivepubstorstd.blob.core.windows.net/public-files/4c2399b7-1631-44b8-b4e0-ca28aed0652e/OLIVEIRA_CHARLES_BELT_12-12.png"
         },
         {
           "rank": 2,
@@ -78,7 +78,7 @@
           "fighter_id": "charles-oliveira",
           "value": "21",
           "athlete_url": "https://www.ufc.com/athlete/Charles-Oliveira",
-          "photo_url": "https://azuswufclivepubstorstd.blob.core.windows.net/public-files/876a16e2-3e7c-42c1-81ed-b45569a8519d/OLIVEIRA_CHARLES_BMFMOCK.png"
+          "photo_url": "https://azuswufclivepubstorstd.blob.core.windows.net/public-files/4c2399b7-1631-44b8-b4e0-ca28aed0652e/OLIVEIRA_CHARLES_BELT_12-12.png"
         },
         {
           "rank": 2,
@@ -188,7 +188,7 @@
           "fighter_id": "charles-oliveira",
           "value": "17",
           "athlete_url": "https://www.ufc.com/athlete/Charles-Oliveira",
-          "photo_url": "https://azuswufclivepubstorstd.blob.core.windows.net/public-files/876a16e2-3e7c-42c1-81ed-b45569a8519d/OLIVEIRA_CHARLES_BMFMOCK.png"
+          "photo_url": "https://azuswufclivepubstorstd.blob.core.windows.net/public-files/4c2399b7-1631-44b8-b4e0-ca28aed0652e/OLIVEIRA_CHARLES_BELT_12-12.png"
         },
         {
           "rank": 2,
