@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T06:52:09+09:00",
+  "generated_at": "2026-12-14T18:19:33+09:00",
   "source": "UFC 공식 미디어 랭킹 · Meta 랭킹",
   "source_url": "https://www.ufc.com/rankings",
   "division_count": 11,
@@ -94,7 +94,7 @@
           "rank": 8,
           "fighter_id": "brandon-moreno",
           "name_ko": "브랜든 모레노",
-          "record": "24승 10패 2무",
+          "record": "25승 10패 2무",
           "country": "Mexico",
           "country_ko": "멕시코"
         },
@@ -154,7 +154,7 @@
           "rank": 14,
           "fighter_id": "charles-johnson",
           "name_ko": "찰스 존슨",
-          "record": "20승 9패",
+          "record": "20승 10패",
           "country": "United States",
           "country_ko": "미국"
         },
@@ -364,7 +364,7 @@
           "rank": 1,
           "fighter_id": "diego-lopes",
           "name_ko": "디에고 로페스",
-          "record": "28승 8패",
+          "record": "29승 8패",
           "country": "Brazil",
           "country_ko": "브라질"
         },
@@ -539,7 +539,7 @@
           "rank": 3,
           "fighter_id": "charles-oliveira",
           "name_ko": "찰스 올리베이라",
-          "record": "37승 11패",
+          "record": "37승 12패",
           "country": "Brazil",
           "country_ko": "브라질"
         },
@@ -1199,7 +1199,7 @@
           "rank": 3,
           "fighter_id": "sergei-pavlovich",
           "name_ko": "세르게이 파블로비치",
-          "record": "21승 3패",
+          "record": "21승 4패",
           "country": "Russia",
           "country_ko": "러시아"
         },
@@ -1913,7 +1913,7 @@
               "rank": 8,
               "fighter_id": "brandon-moreno",
               "name_ko": "브랜든 모레노",
-              "record": "24승 10패 2무",
+              "record": "25승 10패 2무",
               "country": "Mexico",
               "country_ko": "멕시코"
             },
@@ -1973,7 +1973,7 @@
               "rank": 14,
               "fighter_id": "charles-johnson",
               "name_ko": "찰스 존슨",
-              "record": "20승 9패",
+              "record": "20승 10패",
               "country": "United States",
               "country_ko": "미국"
             },
@@ -2183,7 +2183,7 @@
               "rank": 1,
               "fighter_id": "diego-lopes",
               "name_ko": "디에고 로페스",
-              "record": "28승 8패",
+              "record": "29승 8패",
               "country": "Brazil",
               "country_ko": "브라질"
             },
@@ -2358,7 +2358,7 @@
               "rank": 3,
               "fighter_id": "charles-oliveira",
               "name_ko": "찰스 올리베이라",
-              "record": "37승 11패",
+              "record": "37승 12패",
               "country": "Brazil",
               "country_ko": "브라질"
             },
@@ -3018,7 +3018,7 @@
               "rank": 3,
               "fighter_id": "sergei-pavlovich",
               "name_ko": "세르게이 파블로비치",
-              "record": "21승 3패",
+              "record": "21승 4패",
               "country": "Russia",
               "country_ko": "러시아"
             },
@@ -3743,7 +3743,7 @@
               "rank": 9,
               "fighter_id": "brandon-moreno",
               "name_ko": "브랜든 모레노",
-              "record": "24승 10패 2무",
+              "record": "25승 10패 2무",
               "country": "Mexico",
               "country_ko": "멕시코"
             },
@@ -4003,7 +4003,7 @@
               "rank": 2,
               "fighter_id": "diego-lopes",
               "name_ko": "디에고 로페스",
-              "record": "28승 8패",
+              "record": "29승 8패",
               "country": "Brazil",
               "country_ko": "브라질"
             },
@@ -4178,7 +4178,7 @@
               "rank": 3,
               "fighter_id": "charles-oliveira",
               "name_ko": "찰스 올리베이라",
-              "record": "37승 11패",
+              "record": "37승 12패",
               "country": "Brazil",
               "country_ko": "브라질"
             },
@@ -4848,7 +4848,7 @@
               "rank": 4,
               "fighter_id": "sergei-pavlovich",
               "name_ko": "세르게이 파블로비치",
-              "record": "21승 3패",
+              "record": "21승 4패",
               "country": "Russia",
               "country_ko": "러시아"
             },
