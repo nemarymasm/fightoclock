@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T17:40:10+09:00",
+  "generated_at": "2026-12-16T18:25:25+09:00",
   "source": "UFC 공식 미디어 랭킹 · Meta 랭킹",
   "source_url": "https://www.ufc.com/rankings",
   "division_count": 11,
@@ -19,16 +19,6 @@
       },
       "ranked": [
         {
-          "name": "Manel Kape",
-          "ufc_url": "https://www.ufc.com/athlete/manel-kape",
-          "rank": 1,
-          "fighter_id": "manel-kape",
-          "name_ko": "마넬 캅",
-          "record": "23승 7패",
-          "country": "Portugal",
-          "country_ko": "포르투갈"
-        },
-        {
           "name": "Alexandre Pantoja",
           "ufc_url": "https://www.ufc.com/athlete/alexandre-pantoja",
           "rank": 1,
@@ -37,6 +27,16 @@
           "record": "30승 7패",
           "country": "Brazil",
           "country_ko": "브라질"
+        },
+        {
+          "name": "Manel Kape",
+          "ufc_url": "https://www.ufc.com/athlete/manel-kape",
+          "rank": 1,
+          "fighter_id": "manel-kape",
+          "name_ko": "마넬 캅",
+          "record": "23승 7패",
+          "country": "Portugal",
+          "country_ko": "포르투갈"
         },
         {
           "name": "Brandon Royval",
@@ -1679,16 +1679,6 @@
           "country_ko": ""
         },
         {
-          "name": "Joselyne Edwards",
-          "ufc_url": "https://www.ufc.com/athlete/joselyne-edwards",
-          "rank": 2,
-          "fighter_id": "joselyne-edwards",
-          "name_ko": "조슬린 에드워즈",
-          "record": "18승 6패",
-          "country": "Panama",
-          "country_ko": "Panama"
-        },
-        {
           "name": "Julianna Peña",
           "ufc_url": "https://www.ufc.com/athlete/julianna-pena",
           "rank": 2,
@@ -1697,6 +1687,16 @@
           "record": "13승 6패",
           "country": "United States",
           "country_ko": "미국"
+        },
+        {
+          "name": "Joselyne Edwards",
+          "ufc_url": "https://www.ufc.com/athlete/joselyne-edwards",
+          "rank": 2,
+          "fighter_id": "joselyne-edwards",
+          "name_ko": "조슬린 에드워즈",
+          "record": "18승 6패",
+          "country": "Panama",
+          "country_ko": "Panama"
         },
         {
           "name": "Ailin Perez",
@@ -1838,16 +1838,6 @@
           },
           "ranked": [
             {
-              "name": "Manel Kape",
-              "ufc_url": "https://www.ufc.com/athlete/manel-kape",
-              "rank": 1,
-              "fighter_id": "manel-kape",
-              "name_ko": "마넬 캅",
-              "record": "23승 7패",
-              "country": "Portugal",
-              "country_ko": "포르투갈"
-            },
-            {
               "name": "Alexandre Pantoja",
               "ufc_url": "https://www.ufc.com/athlete/alexandre-pantoja",
               "rank": 1,
@@ -1856,6 +1846,16 @@
               "record": "30승 7패",
               "country": "Brazil",
               "country_ko": "브라질"
+            },
+            {
+              "name": "Manel Kape",
+              "ufc_url": "https://www.ufc.com/athlete/manel-kape",
+              "rank": 1,
+              "fighter_id": "manel-kape",
+              "name_ko": "마넬 캅",
+              "record": "23승 7패",
+              "country": "Portugal",
+              "country_ko": "포르투갈"
             },
             {
               "name": "Brandon Royval",
@@ -3498,16 +3498,6 @@
               "country_ko": ""
             },
             {
-              "name": "Joselyne Edwards",
-              "ufc_url": "https://www.ufc.com/athlete/joselyne-edwards",
-              "rank": 2,
-              "fighter_id": "joselyne-edwards",
-              "name_ko": "조슬린 에드워즈",
-              "record": "18승 6패",
-              "country": "Panama",
-              "country_ko": "Panama"
-            },
-            {
               "name": "Julianna Peña",
               "ufc_url": "https://www.ufc.com/athlete/julianna-pena",
               "rank": 2,
@@ -3516,6 +3506,16 @@
               "record": "13승 6패",
               "country": "United States",
               "country_ko": "미국"
+            },
+            {
+              "name": "Joselyne Edwards",
+              "ufc_url": "https://www.ufc.com/athlete/joselyne-edwards",
+              "rank": 2,
+              "fighter_id": "joselyne-edwards",
+              "name_ko": "조슬린 에드워즈",
+              "record": "18승 6패",
+              "country": "Panama",
+              "country_ko": "Panama"
             },
             {
               "name": "Ailin Perez",
