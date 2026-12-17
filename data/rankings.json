@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T22:21:01+09:00",
+  "generated_at": "2026-12-18T07:12:43+09:00",
   "source": "UFC 공식 미디어 랭킹 · Meta 랭킹",
   "source_url": "https://www.ufc.com/rankings",
   "division_count": 11,
@@ -31,7 +31,7 @@
         {
           "name": "Alexandre Pantoja",
           "ufc_url": "https://www.ufc.com/athlete/alexandre-pantoja",
-          "rank": 1,
+          "rank": 2,
           "fighter_id": "alexandre-pantoja",
           "name_ko": "알렉산드레 판토자",
           "record": "30승 7패",
@@ -79,24 +79,24 @@
           "country_ko": "잉글랜드"
         },
         {
-          "name": "Asu Almabayev",
-          "ufc_url": "https://www.ufc.com/athlete/asu-almabayev",
-          "rank": 7,
-          "fighter_id": "asu-almabayev",
-          "name_ko": "아수 알마바예프",
-          "record": "24승 4패",
-          "country": "Kazakhstan",
-          "country_ko": "카자흐스탄"
-        },
-        {
           "name": "Brandon Moreno",
           "ufc_url": "https://www.ufc.com/athlete/brandon-moreno",
-          "rank": 8,
+          "rank": 7,
           "fighter_id": "brandon-moreno",
           "name_ko": "브랜든 모레노",
           "record": "25승 10패 2무",
           "country": "Mexico",
           "country_ko": "멕시코"
+        },
+        {
+          "name": "Asu Almabayev",
+          "ufc_url": "https://www.ufc.com/athlete/asu-almabayev",
+          "rank": 8,
+          "fighter_id": "asu-almabayev",
+          "name_ko": "아수 알마바예프",
+          "record": "24승 4패",
+          "country": "Kazakhstan",
+          "country_ko": "카자흐스탄"
         },
         {
           "name": "Amir Albazi",
@@ -130,7 +130,7 @@
         },
         {
           "name": "Steve Erceg",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/steve-erceg",
+          "ufc_url": "https://www.ufc.com/athlete/steve-erceg",
           "rank": 12,
           "fighter_id": "steve-erceg",
           "name_ko": "스티브 얼섹",
@@ -141,7 +141,7 @@
         {
           "name": "Sumudaerji",
           "ufc_url": "https://www.ufc.com/athlete/su-mudaerji",
-          "rank": 12,
+          "rank": 13,
           "fighter_id": "su-mudaerji",
           "name_ko": "수무다얼지",
           "record": "20승 7패",
@@ -149,24 +149,24 @@
           "country_ko": "중국"
         },
         {
-          "name": "Charles Johnson",
-          "ufc_url": "https://www.ufc.com/athlete/charles-johnson",
-          "rank": 14,
-          "fighter_id": "charles-johnson",
-          "name_ko": "찰스 존슨",
-          "record": "20승 10패",
-          "country": "United States",
-          "country_ko": "미국"
-        },
-        {
           "name": "Tagir Ulanbekov",
           "ufc_url": "https://www.ufc.com/athlete/tagir-ulanbekov",
-          "rank": 15,
+          "rank": 14,
           "fighter_id": "tagir-ulanbekov",
           "name_ko": "타기르 울란베코프",
           "record": "17승 3패",
           "country": "",
           "country_ko": ""
+        },
+        {
+          "name": "Alex Perez",
+          "ufc_url": "https://www.ufc.com/athlete/alex-perez",
+          "rank": 15,
+          "fighter_id": "alex-perez",
+          "name_ko": "알렉스 페레즈",
+          "record": "26승 11패",
+          "country": "United States",
+          "country_ko": "미국"
         }
       ]
     },
@@ -245,7 +245,7 @@
         },
         {
           "name": "Payton Talbott",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/payton-talbott",
+          "ufc_url": "https://www.ufc.com/athlete/payton-talbott",
           "rank": 7,
           "fighter_id": "payton-talbott",
           "name_ko": "페이튼 탤벗",
@@ -294,16 +294,6 @@
           "country_ko": "에콰도르"
         },
         {
-          "name": "Marcus McGhee",
-          "ufc_url": "https://www.ufc.com/athlete/marcus-mcghee",
-          "rank": 12,
-          "fighter_id": "marcus-mcghee",
-          "name_ko": "마커스 맥기",
-          "record": "12승 2패",
-          "country": "United States",
-          "country_ko": "미국"
-        },
-        {
           "name": "Deiveson Figueiredo",
           "ufc_url": "https://www.ufc.com/athlete/deiveson-figueiredo",
           "rank": 12,
@@ -312,6 +302,16 @@
           "record": "25승 8패 1무",
           "country": "Brazil",
           "country_ko": "브라질"
+        },
+        {
+          "name": "Marcus McGhee",
+          "ufc_url": "https://www.ufc.com/athlete/marcus-mcghee",
+          "rank": 12,
+          "fighter_id": "marcus-mcghee",
+          "name_ko": "마커스 맥기",
+          "record": "12승 2패",
+          "country": "United States",
+          "country_ko": "미국"
         },
         {
           "name": "Raoni Barcelos",
@@ -350,7 +350,7 @@
       "ranked": [
         {
           "name": "Movsar Evloev",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/movsar-evloev",
+          "ufc_url": "https://www.ufc.com/athlete/movsar-evloev",
           "rank": 1,
           "fighter_id": "movsar-evloev",
           "name_ko": "모브사르 에블로예프",
@@ -361,7 +361,7 @@
         {
           "name": "Diego Lopes",
           "ufc_url": "https://www.ufc.com/athlete/diego-lopes",
-          "rank": 1,
+          "rank": 2,
           "fighter_id": "diego-lopes",
           "name_ko": "디에고 로페스",
           "record": "29승 8패",
@@ -430,7 +430,7 @@
         },
         {
           "name": "Youssef Zalal",
-          "ufc_url": "https://www.ufc.com/athlete/youssef-zalal",
+          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/youssef-zalal",
           "rank": 9,
           "fighter_id": "youssef-zalal",
           "name_ko": "유세프 잘랄",
@@ -440,7 +440,7 @@
         },
         {
           "name": "Steve Garcia",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/steve-garcia",
+          "ufc_url": "https://www.ufc.com/athlete/steve-garcia",
           "rank": 10,
           "fighter_id": "steve-garcia",
           "name_ko": "스티브 가르시아",
@@ -460,7 +460,7 @@
         },
         {
           "name": "Patricio Pitbull",
-          "ufc_url": "https://www.ufc.com/athlete/patricio-freire",
+          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/patricio-freire",
           "rank": 12,
           "fighter_id": "patricio-pitbull",
           "name_ko": "파트리시오 핏불",
@@ -470,7 +470,7 @@
         },
         {
           "name": "Pat Sabatini",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/pat-sabatini",
+          "ufc_url": "https://www.ufc.com/athlete/pat-sabatini",
           "rank": 13,
           "fighter_id": "pat-sabatini",
           "name_ko": "팻 사바티니",
@@ -505,7 +505,7 @@
       "wc_en": "Lightweight",
       "champion": {
         "name": "Justin Gaethje",
-        "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/justin-gaethje",
+        "ufc_url": "https://www.ufc.com/athlete/justin-gaethje",
         "fighter_id": "justin-gaethje",
         "name_ko": "저스틴 게이치",
         "record": "28승 5패",
@@ -544,18 +544,18 @@
           "country_ko": "브라질"
         },
         {
-          "name": "Max Holloway",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/max-holloway",
+          "name": "Diego Lopes",
+          "ufc_url": "https://www.ufc.com/athlete/diego-lopes",
           "rank": 4,
-          "fighter_id": "max-holloway",
-          "name_ko": "맥스 할로웨이",
-          "record": "27승 9패",
-          "country": "United States",
-          "country_ko": "미국"
+          "fighter_id": "diego-lopes",
+          "name_ko": "디에고 로페스",
+          "record": "29승 8패",
+          "country": "Brazil",
+          "country_ko": "브라질"
         },
         {
           "name": "Paddy Pimblett",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/paddy-pimblett",
+          "ufc_url": "https://www.ufc.com/athlete/paddy-pimblett",
           "rank": 5,
           "fighter_id": "paddy-pimblett",
           "name_ko": "패디 핌블렛",
@@ -564,9 +564,19 @@
           "country_ko": "잉글랜드"
         },
         {
+          "name": "Max Holloway",
+          "ufc_url": "https://www.ufc.com/athlete/max-holloway",
+          "rank": 6,
+          "fighter_id": "max-holloway",
+          "name_ko": "맥스 할로웨이",
+          "record": "27승 9패",
+          "country": "United States",
+          "country_ko": "미국"
+        },
+        {
           "name": "Benoît Saint Denis",
           "ufc_url": "https://www.ufc.com/athlete/benoit-saint-denis",
-          "rank": 6,
+          "rank": 7,
           "fighter_id": "beno-t-saint-denis",
           "name_ko": "브누아 생드니",
           "record": "17승 4패",
@@ -576,7 +586,7 @@
         {
           "name": "Quillan Salkilld",
           "ufc_url": "https://www.ufc.com/athlete/quillan-salkilld",
-          "rank": 7,
+          "rank": 8,
           "fighter_id": "quillan-salkilld",
           "name_ko": "퀼런 살킬드",
           "record": "13승 1패",
@@ -586,7 +596,7 @@
         {
           "name": "Mauricio Ruffy",
           "ufc_url": "https://www.ufc.com/athlete/mauricio-ruffy",
-          "rank": 8,
+          "rank": 9,
           "fighter_id": "maur-cio-ruffy",
           "name_ko": "마우리시오 루피",
           "record": "14승 3패",
@@ -596,7 +606,7 @@
         {
           "name": "Salahdine Parnasse",
           "ufc_url": "https://www.ufc.com/athlete/salahdine-parnasse",
-          "rank": 9,
+          "rank": 10,
           "fighter_id": "salahdine-parnasse",
           "name_ko": "살라딘 파르나스",
           "record": "24승 2패",
@@ -606,7 +616,7 @@
         {
           "name": "Mateusz Gamrot",
           "ufc_url": "https://www.ufc.com/athlete/mateusz-gamrot",
-          "rank": 10,
+          "rank": 11,
           "fighter_id": "mateusz-gamrot",
           "name_ko": "마테우시 감로트",
           "record": "26승 5패",
@@ -614,18 +624,8 @@
           "country_ko": "폴란드"
         },
         {
-          "name": "Rafael Fiziev",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/rafael-fiziev",
-          "rank": 11,
-          "fighter_id": "rafael-fiziev",
-          "name_ko": "라파엘 피지에프",
-          "record": "14승 5패",
-          "country": "Azerbaijan",
-          "country_ko": "아제르바이잔"
-        },
-        {
           "name": "Tom Nolan",
-          "ufc_url": "https://www.ufc.com/athlete/tom-nolan",
+          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/tom-nolan",
           "rank": 12,
           "fighter_id": "tom-nolan",
           "name_ko": "톰 놀란",
@@ -634,14 +634,14 @@
           "country_ko": "호주"
         },
         {
-          "name": "Renato Moicano",
-          "ufc_url": "https://www.ufc.com/athlete/renato-moicano",
+          "name": "Rafael Fiziev",
+          "ufc_url": "https://www.ufc.com/athlete/rafael-fiziev",
           "rank": 13,
-          "fighter_id": "renato-moicano",
-          "name_ko": "헤나토 모이카노",
-          "record": "21승 8패 1무",
-          "country": "Brazil",
-          "country_ko": "브라질"
+          "fighter_id": "rafael-fiziev",
+          "name_ko": "라파엘 피지에프",
+          "record": "14승 5패",
+          "country": "Azerbaijan",
+          "country_ko": "아제르바이잔"
         },
         {
           "name": "Dan Hooker",
@@ -654,14 +654,14 @@
           "country_ko": "뉴질랜드"
         },
         {
-          "name": "Grant Dawson",
-          "ufc_url": "https://www.ufc.com/athlete/grant-dawson",
+          "name": "Renato Moicano",
+          "ufc_url": "https://www.ufc.com/athlete/renato-moicano",
           "rank": 15,
-          "fighter_id": "grant-dawson",
-          "name_ko": "그랜트 도슨",
-          "record": "25승 3패 1무",
-          "country": "United States",
-          "country_ko": "미국"
+          "fighter_id": "renato-moicano",
+          "name_ko": "헤나토 모이카노",
+          "record": "21승 8패 1무",
+          "country": "Brazil",
+          "country_ko": "브라질"
         }
       ]
     },
@@ -680,7 +680,7 @@
       "ranked": [
         {
           "name": "Ian Machado Garry",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/ian-machado-garry",
+          "ufc_url": "https://www.ufc.com/athlete/ian-machado-garry",
           "rank": 1,
           "fighter_id": "ian-machado-garry",
           "name_ko": "이안 마샤두 개리",
@@ -975,7 +975,7 @@
         },
         {
           "name": "Bo Nickal",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/bo-nickal",
+          "ufc_url": "https://www.ufc.com/athlete/bo-nickal",
           "rank": 14,
           "fighter_id": "bo-nickal",
           "name_ko": "보 니컬",
@@ -1194,14 +1194,14 @@
           "country_ko": "러시아"
         },
         {
-          "name": "Sergei Pavlovich",
-          "ufc_url": "https://www.ufc.com/athlete/sergei-pavlovich",
+          "name": "Alex Pereira",
+          "ufc_url": "https://www.ufc.com/athlete/alex-pereira",
           "rank": 3,
-          "fighter_id": "sergei-pavlovich",
-          "name_ko": "세르게이 파블로비치",
-          "record": "21승 4패",
-          "country": "Russia",
-          "country_ko": "러시아"
+          "fighter_id": "alex-pereira",
+          "name_ko": "알렉스 페레이라",
+          "record": "13승 4패",
+          "country": "Brazil",
+          "country_ko": "브라질"
         },
         {
           "name": "Josh Hokit",
@@ -1214,9 +1214,19 @@
           "country_ko": "미국"
         },
         {
-          "name": "Curtis Blaydes",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/curtis-blaydes",
+          "name": "Sergei Pavlovich",
+          "ufc_url": "https://www.ufc.com/athlete/sergei-pavlovich",
           "rank": 5,
+          "fighter_id": "sergei-pavlovich",
+          "name_ko": "세르게이 파블로비치",
+          "record": "21승 4패",
+          "country": "Russia",
+          "country_ko": "러시아"
+        },
+        {
+          "name": "Curtis Blaydes",
+          "ufc_url": "https://www.ufc.com/athlete/curtis-blaydes",
+          "rank": 6,
           "fighter_id": "curtis-blaydes",
           "name_ko": "커티스 블레이즈",
           "record": "20승 6패",
@@ -1226,7 +1236,7 @@
         {
           "name": "Johnny Walker",
           "ufc_url": "https://www.ufc.com/athlete/johnny-walker",
-          "rank": 6,
+          "rank": 7,
           "fighter_id": "johnny-walker",
           "name_ko": "조니 워커",
           "record": "24승 10패",
@@ -1236,7 +1246,7 @@
         {
           "name": "Rizvan Kuniev",
           "ufc_url": "https://www.ufc.com/athlete/rizvan-kuniev",
-          "rank": 7,
+          "rank": 8,
           "fighter_id": "rizvan-kuniev",
           "name_ko": "리즈반 쿠니예프",
           "record": "14승 4패 1무",
@@ -1246,7 +1256,7 @@
         {
           "name": "Waldo Cortes Acosta",
           "ufc_url": "https://www.ufc.com/athlete/waldo-cortes-acosta",
-          "rank": 8,
+          "rank": 9,
           "fighter_id": "waldo-cortes-acosta",
           "name_ko": "왈도 코르테스-아코스타",
           "record": "17승 5패",
@@ -1256,7 +1266,7 @@
         {
           "name": "Vitor Petrino",
           "ufc_url": "https://www.ufc.com/athlete/vitor-petrino",
-          "rank": 9,
+          "rank": 10,
           "fighter_id": "vitor-petrino",
           "name_ko": "비토르 페트리노",
           "record": "15승 2패",
@@ -1266,7 +1276,7 @@
         {
           "name": "Serghei Spivac",
           "ufc_url": "https://www.ufc.com/athlete/serghei-spivac",
-          "rank": 10,
+          "rank": 11,
           "fighter_id": "serghei-spivac",
           "name_ko": "세르게이 스피박",
           "record": "18승 7패",
@@ -1275,8 +1285,8 @@
         },
         {
           "name": "Ante Delija",
-          "ufc_url": "https://www.ufc.com/athlete/ante-delija",
-          "rank": 11,
+          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/ante-delija",
+          "rank": 12,
           "fighter_id": "ante-delija",
           "name_ko": "안테 델리야",
           "record": "26승 8패",
@@ -1286,7 +1296,7 @@
         {
           "name": "Valter Walker",
           "ufc_url": "https://www.ufc.com/athlete/valter-walker",
-          "rank": 12,
+          "rank": 13,
           "fighter_id": "valter-walker",
           "name_ko": "발터 워커",
           "record": "16승 1패",
@@ -1296,7 +1306,7 @@
         {
           "name": "Tyrell Fortune",
           "ufc_url": "https://www.ufc.com/athlete/tyrell-fortune",
-          "rank": 13,
+          "rank": 14,
           "fighter_id": "tyrell-fortune",
           "name_ko": "타이렐 포춘",
           "record": "18승 4패",
@@ -1305,21 +1315,11 @@
         },
         {
           "name": "Derrick Lewis",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/derrick-lewis",
-          "rank": 14,
+          "ufc_url": "https://www.ufc.com/athlete/derrick-lewis",
+          "rank": 15,
           "fighter_id": "derrick-lewis",
           "name_ko": "데릭 루이스",
           "record": "29승 14패",
-          "country": "",
-          "country_ko": ""
-        },
-        {
-          "name": "Aleksandar Rakić",
-          "ufc_url": "https://www.ufc.com/athlete/aleksandar-rakic",
-          "rank": 15,
-          "fighter_id": "aleksandar-raki",
-          "name_ko": "알렉산다르 라키치",
-          "record": "15승 6패",
           "country": "",
           "country_ko": ""
         }
@@ -1350,7 +1350,7 @@
         },
         {
           "name": "Tatiana Suarez",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/tatiana-suarez",
+          "ufc_url": "https://www.ufc.com/athlete/tatiana-suarez",
           "rank": 2,
           "fighter_id": "tatiana-suarez",
           "name_ko": "타티아나 수아레스",
@@ -1449,24 +1449,24 @@
           "country_ko": ""
         },
         {
-          "name": "Amanda Ribas",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/amanda-ribas",
-          "rank": 12,
-          "fighter_id": "amanda-ribas",
-          "name_ko": "아만다 히바스",
-          "record": "13승 7패",
-          "country": "",
-          "country_ko": ""
-        },
-        {
           "name": "Piera Rodriguez",
           "ufc_url": "https://www.ufc.com/athlete/piera-rodriguez",
-          "rank": 13,
+          "rank": 12,
           "fighter_id": "piera-rodriguez",
           "name_ko": "피에라 로드리게스",
           "record": "13승 2패",
           "country": "Venezuela",
           "country_ko": "Venezuela"
+        },
+        {
+          "name": "Amanda Ribas",
+          "ufc_url": "https://www.ufc.com/athlete/amanda-ribas",
+          "rank": 13,
+          "fighter_id": "amanda-ribas",
+          "name_ko": "아만다 히바스",
+          "record": "13승 7패",
+          "country": "",
+          "country_ko": ""
         },
         {
           "name": "Angela Hill",
@@ -1495,7 +1495,7 @@
       "wc_en": "Women's Flyweight",
       "champion": {
         "name": "Natalia Silva",
-        "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/natalia-silva",
+        "ufc_url": "https://www.ufc.com/athlete/natalia-silva",
         "fighter_id": "nat-lia-silva",
         "name_ko": "나탈리아 실바",
         "record": "21승 5패 1무",
@@ -1525,7 +1525,7 @@
         },
         {
           "name": "Manon Fiorot",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/manon-fiorot",
+          "ufc_url": "https://www.ufc.com/athlete/manon-fiorot",
           "rank": 3,
           "fighter_id": "manon-fiorot",
           "name_ko": "마농 피오로",
@@ -1555,7 +1555,7 @@
         },
         {
           "name": "Rose Namajunas",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/rose-namajunas",
+          "ufc_url": "https://www.ufc.com/athlete/rose-namajunas",
           "rank": 6,
           "fighter_id": "rose-namajunas",
           "name_ko": "로즈 나마유나스",
@@ -1615,7 +1615,7 @@
         },
         {
           "name": "Casey O'Neill",
-          "ufc_url": "https://www.ufc.com/athlete/casey-oneill",
+          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/casey-oneill",
           "rank": 12,
           "fighter_id": "casey-o-neill",
           "name_ko": "케이시 오닐",
@@ -1625,7 +1625,7 @@
         },
         {
           "name": "Eduarda Moura",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/eduarda-moura",
+          "ufc_url": "https://www.ufc.com/athlete/eduarda-moura",
           "rank": 13,
           "fighter_id": "eduarda-moura",
           "name_ko": "에두아르다 모우라",
@@ -1635,7 +1635,7 @@
         },
         {
           "name": "Regina Tarin",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/regina-malpica-rivera",
+          "ufc_url": "https://www.ufc.com/athlete/regina-malpica-rivera",
           "rank": 14,
           "fighter_id": "regina-tarin",
           "name_ko": "레지나 타린",
@@ -1680,7 +1680,7 @@
         },
         {
           "name": "Joselyne Edwards",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/joselyne-edwards",
+          "ufc_url": "https://www.ufc.com/athlete/joselyne-edwards",
           "rank": 2,
           "fighter_id": "joselyne-edwards",
           "name_ko": "조슬린 에드워즈",
@@ -1691,7 +1691,7 @@
         {
           "name": "Julianna Peña",
           "ufc_url": "https://www.ufc.com/athlete/julianna-pena",
-          "rank": 2,
+          "rank": 3,
           "fighter_id": "julianna-pe-a",
           "name_ko": "줄리아나 페냐",
           "record": "13승 6패",
@@ -1739,9 +1739,19 @@
           "country_ko": ""
         },
         {
-          "name": "Raquel Pennington",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/raquel-pennington",
+          "name": "Michelle Montague",
+          "ufc_url": "https://www.ufc.com/athlete/michelle-montague",
           "rank": 8,
+          "fighter_id": "michelle-montague",
+          "name_ko": "미셸 몬태규",
+          "record": "9승 0패",
+          "country": "New Zealand",
+          "country_ko": "뉴질랜드"
+        },
+        {
+          "name": "Raquel Pennington",
+          "ufc_url": "https://www.ufc.com/athlete/raquel-pennington",
+          "rank": 9,
           "fighter_id": "raquel-pennington",
           "name_ko": "라켈 페닝턴",
           "record": "16승 10패",
@@ -1749,18 +1759,8 @@
           "country_ko": "미국"
         },
         {
-          "name": "Jacqueline Cavalcanti",
-          "ufc_url": "https://www.ufc.com/athlete/jacqueline-cavalcanti",
-          "rank": 9,
-          "fighter_id": "jacqueline-cavalcanti",
-          "name_ko": "자클린 카발칸티",
-          "record": "10승 3패",
-          "country": "Portugal",
-          "country_ko": "포르투갈"
-        },
-        {
           "name": "Karol Rosa",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/karol-rosa",
+          "ufc_url": "https://www.ufc.com/athlete/karol-rosa",
           "rank": 10,
           "fighter_id": "karol-rosa",
           "name_ko": "카롤 호자",
@@ -1769,14 +1769,14 @@
           "country_ko": "브라질"
         },
         {
-          "name": "Michelle Montague",
-          "ufc_url": "https://www.ufc.com/athlete/michelle-montague",
+          "name": "Jacqueline Cavalcanti",
+          "ufc_url": "https://www.ufc.com/athlete/jacqueline-cavalcanti",
           "rank": 11,
-          "fighter_id": "michelle-montague",
-          "name_ko": "미셸 몬태규",
-          "record": "9승 0패",
-          "country": "New Zealand",
-          "country_ko": "뉴질랜드"
+          "fighter_id": "jacqueline-cavalcanti",
+          "name_ko": "자클린 카발칸티",
+          "record": "10승 3패",
+          "country": "Portugal",
+          "country_ko": "포르투갈"
         },
         {
           "name": "Nora Cornolle",
@@ -1790,7 +1790,7 @@
         },
         {
           "name": "Alice Pereira",
-          "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/alice-pereira",
+          "ufc_url": "https://www.ufc.com/athlete/alice-pereira",
           "rank": 13,
           "fighter_id": "alice-pereira",
           "name_ko": "알리시 페레이라",
@@ -1850,7 +1850,7 @@
             {
               "name": "Alexandre Pantoja",
               "ufc_url": "https://www.ufc.com/athlete/alexandre-pantoja",
-              "rank": 1,
+              "rank": 2,
               "fighter_id": "alexandre-pantoja",
               "name_ko": "알렉산드레 판토자",
               "record": "30승 7패",
@@ -1898,24 +1898,24 @@
               "country_ko": "잉글랜드"
             },
             {
-              "name": "Asu Almabayev",
-              "ufc_url": "https://www.ufc.com/athlete/asu-almabayev",
-              "rank": 7,
-              "fighter_id": "asu-almabayev",
-              "name_ko": "아수 알마바예프",
-              "record": "24승 4패",
-              "country": "Kazakhstan",
-              "country_ko": "카자흐스탄"
-            },
-            {
               "name": "Brandon Moreno",
               "ufc_url": "https://www.ufc.com/athlete/brandon-moreno",
-              "rank": 8,
+              "rank": 7,
               "fighter_id": "brandon-moreno",
               "name_ko": "브랜든 모레노",
               "record": "25승 10패 2무",
               "country": "Mexico",
               "country_ko": "멕시코"
+            },
+            {
+              "name": "Asu Almabayev",
+              "ufc_url": "https://www.ufc.com/athlete/asu-almabayev",
+              "rank": 8,
+              "fighter_id": "asu-almabayev",
+              "name_ko": "아수 알마바예프",
+              "record": "24승 4패",
+              "country": "Kazakhstan",
+              "country_ko": "카자흐스탄"
             },
             {
               "name": "Amir Albazi",
@@ -1949,7 +1949,7 @@
             },
             {
               "name": "Steve Erceg",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/steve-erceg",
+              "ufc_url": "https://www.ufc.com/athlete/steve-erceg",
               "rank": 12,
               "fighter_id": "steve-erceg",
               "name_ko": "스티브 얼섹",
@@ -1960,7 +1960,7 @@
             {
               "name": "Sumudaerji",
               "ufc_url": "https://www.ufc.com/athlete/su-mudaerji",
-              "rank": 12,
+              "rank": 13,
               "fighter_id": "su-mudaerji",
               "name_ko": "수무다얼지",
               "record": "20승 7패",
@@ -1968,24 +1968,24 @@
               "country_ko": "중국"
             },
             {
-              "name": "Charles Johnson",
-              "ufc_url": "https://www.ufc.com/athlete/charles-johnson",
-              "rank": 14,
-              "fighter_id": "charles-johnson",
-              "name_ko": "찰스 존슨",
-              "record": "20승 10패",
-              "country": "United States",
-              "country_ko": "미국"
-            },
-            {
               "name": "Tagir Ulanbekov",
               "ufc_url": "https://www.ufc.com/athlete/tagir-ulanbekov",
-              "rank": 15,
+              "rank": 14,
               "fighter_id": "tagir-ulanbekov",
               "name_ko": "타기르 울란베코프",
               "record": "17승 3패",
               "country": "",
               "country_ko": ""
+            },
+            {
+              "name": "Alex Perez",
+              "ufc_url": "https://www.ufc.com/athlete/alex-perez",
+              "rank": 15,
+              "fighter_id": "alex-perez",
+              "name_ko": "알렉스 페레즈",
+              "record": "26승 11패",
+              "country": "United States",
+              "country_ko": "미국"
             }
           ]
         },
@@ -2064,7 +2064,7 @@
             },
             {
               "name": "Payton Talbott",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/payton-talbott",
+              "ufc_url": "https://www.ufc.com/athlete/payton-talbott",
               "rank": 7,
               "fighter_id": "payton-talbott",
               "name_ko": "페이튼 탤벗",
@@ -2113,16 +2113,6 @@
               "country_ko": "에콰도르"
             },
             {
-              "name": "Marcus McGhee",
-              "ufc_url": "https://www.ufc.com/athlete/marcus-mcghee",
-              "rank": 12,
-              "fighter_id": "marcus-mcghee",
-              "name_ko": "마커스 맥기",
-              "record": "12승 2패",
-              "country": "United States",
-              "country_ko": "미국"
-            },
-            {
               "name": "Deiveson Figueiredo",
               "ufc_url": "https://www.ufc.com/athlete/deiveson-figueiredo",
               "rank": 12,
@@ -2131,6 +2121,16 @@
               "record": "25승 8패 1무",
               "country": "Brazil",
               "country_ko": "브라질"
+            },
+            {
+              "name": "Marcus McGhee",
+              "ufc_url": "https://www.ufc.com/athlete/marcus-mcghee",
+              "rank": 12,
+              "fighter_id": "marcus-mcghee",
+              "name_ko": "마커스 맥기",
+              "record": "12승 2패",
+              "country": "United States",
+              "country_ko": "미국"
             },
             {
               "name": "Raoni Barcelos",
@@ -2169,7 +2169,7 @@
           "ranked": [
             {
               "name": "Movsar Evloev",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/movsar-evloev",
+              "ufc_url": "https://www.ufc.com/athlete/movsar-evloev",
               "rank": 1,
               "fighter_id": "movsar-evloev",
               "name_ko": "모브사르 에블로예프",
@@ -2180,7 +2180,7 @@
             {
               "name": "Diego Lopes",
               "ufc_url": "https://www.ufc.com/athlete/diego-lopes",
-              "rank": 1,
+              "rank": 2,
               "fighter_id": "diego-lopes",
               "name_ko": "디에고 로페스",
               "record": "29승 8패",
@@ -2249,7 +2249,7 @@
             },
             {
               "name": "Youssef Zalal",
-              "ufc_url": "https://www.ufc.com/athlete/youssef-zalal",
+              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/youssef-zalal",
               "rank": 9,
               "fighter_id": "youssef-zalal",
               "name_ko": "유세프 잘랄",
@@ -2259,7 +2259,7 @@
             },
             {
               "name": "Steve Garcia",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/steve-garcia",
+              "ufc_url": "https://www.ufc.com/athlete/steve-garcia",
               "rank": 10,
               "fighter_id": "steve-garcia",
               "name_ko": "스티브 가르시아",
@@ -2279,7 +2279,7 @@
             },
             {
               "name": "Patricio Pitbull",
-              "ufc_url": "https://www.ufc.com/athlete/patricio-freire",
+              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/patricio-freire",
               "rank": 12,
               "fighter_id": "patricio-pitbull",
               "name_ko": "파트리시오 핏불",
@@ -2289,7 +2289,7 @@
             },
             {
               "name": "Pat Sabatini",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/pat-sabatini",
+              "ufc_url": "https://www.ufc.com/athlete/pat-sabatini",
               "rank": 13,
               "fighter_id": "pat-sabatini",
               "name_ko": "팻 사바티니",
@@ -2324,7 +2324,7 @@
           "wc_en": "Lightweight",
           "champion": {
             "name": "Justin Gaethje",
-            "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/justin-gaethje",
+            "ufc_url": "https://www.ufc.com/athlete/justin-gaethje",
             "fighter_id": "justin-gaethje",
             "name_ko": "저스틴 게이치",
             "record": "28승 5패",
@@ -2363,18 +2363,18 @@
               "country_ko": "브라질"
             },
             {
-              "name": "Max Holloway",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/max-holloway",
+              "name": "Diego Lopes",
+              "ufc_url": "https://www.ufc.com/athlete/diego-lopes",
               "rank": 4,
-              "fighter_id": "max-holloway",
-              "name_ko": "맥스 할로웨이",
-              "record": "27승 9패",
-              "country": "United States",
-              "country_ko": "미국"
+              "fighter_id": "diego-lopes",
+              "name_ko": "디에고 로페스",
+              "record": "29승 8패",
+              "country": "Brazil",
+              "country_ko": "브라질"
             },
             {
               "name": "Paddy Pimblett",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/paddy-pimblett",
+              "ufc_url": "https://www.ufc.com/athlete/paddy-pimblett",
               "rank": 5,
               "fighter_id": "paddy-pimblett",
               "name_ko": "패디 핌블렛",
@@ -2383,9 +2383,19 @@
               "country_ko": "잉글랜드"
             },
             {
+              "name": "Max Holloway",
+              "ufc_url": "https://www.ufc.com/athlete/max-holloway",
+              "rank": 6,
+              "fighter_id": "max-holloway",
+              "name_ko": "맥스 할로웨이",
+              "record": "27승 9패",
+              "country": "United States",
+              "country_ko": "미국"
+            },
+            {
               "name": "Benoît Saint Denis",
               "ufc_url": "https://www.ufc.com/athlete/benoit-saint-denis",
-              "rank": 6,
+              "rank": 7,
               "fighter_id": "beno-t-saint-denis",
               "name_ko": "브누아 생드니",
               "record": "17승 4패",
@@ -2395,7 +2405,7 @@
             {
               "name": "Quillan Salkilld",
               "ufc_url": "https://www.ufc.com/athlete/quillan-salkilld",
-              "rank": 7,
+              "rank": 8,
               "fighter_id": "quillan-salkilld",
               "name_ko": "퀼런 살킬드",
               "record": "13승 1패",
@@ -2405,7 +2415,7 @@
             {
               "name": "Mauricio Ruffy",
               "ufc_url": "https://www.ufc.com/athlete/mauricio-ruffy",
-              "rank": 8,
+              "rank": 9,
               "fighter_id": "maur-cio-ruffy",
               "name_ko": "마우리시오 루피",
               "record": "14승 3패",
@@ -2415,7 +2425,7 @@
             {
               "name": "Salahdine Parnasse",
               "ufc_url": "https://www.ufc.com/athlete/salahdine-parnasse",
-              "rank": 9,
+              "rank": 10,
               "fighter_id": "salahdine-parnasse",
               "name_ko": "살라딘 파르나스",
               "record": "24승 2패",
@@ -2425,7 +2435,7 @@
             {
               "name": "Mateusz Gamrot",
               "ufc_url": "https://www.ufc.com/athlete/mateusz-gamrot",
-              "rank": 10,
+              "rank": 11,
               "fighter_id": "mateusz-gamrot",
               "name_ko": "마테우시 감로트",
               "record": "26승 5패",
@@ -2433,18 +2443,8 @@
               "country_ko": "폴란드"
             },
             {
-              "name": "Rafael Fiziev",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/rafael-fiziev",
-              "rank": 11,
-              "fighter_id": "rafael-fiziev",
-              "name_ko": "라파엘 피지에프",
-              "record": "14승 5패",
-              "country": "Azerbaijan",
-              "country_ko": "아제르바이잔"
-            },
-            {
               "name": "Tom Nolan",
-              "ufc_url": "https://www.ufc.com/athlete/tom-nolan",
+              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/tom-nolan",
               "rank": 12,
               "fighter_id": "tom-nolan",
               "name_ko": "톰 놀란",
@@ -2453,14 +2453,14 @@
               "country_ko": "호주"
             },
             {
-              "name": "Renato Moicano",
-              "ufc_url": "https://www.ufc.com/athlete/renato-moicano",
+              "name": "Rafael Fiziev",
+              "ufc_url": "https://www.ufc.com/athlete/rafael-fiziev",
               "rank": 13,
-              "fighter_id": "renato-moicano",
-              "name_ko": "헤나토 모이카노",
-              "record": "21승 8패 1무",
-              "country": "Brazil",
-              "country_ko": "브라질"
+              "fighter_id": "rafael-fiziev",
+              "name_ko": "라파엘 피지에프",
+              "record": "14승 5패",
+              "country": "Azerbaijan",
+              "country_ko": "아제르바이잔"
             },
             {
               "name": "Dan Hooker",
@@ -2473,14 +2473,14 @@
               "country_ko": "뉴질랜드"
             },
             {
-              "name": "Grant Dawson",
-              "ufc_url": "https://www.ufc.com/athlete/grant-dawson",
+              "name": "Renato Moicano",
+              "ufc_url": "https://www.ufc.com/athlete/renato-moicano",
               "rank": 15,
-              "fighter_id": "grant-dawson",
-              "name_ko": "그랜트 도슨",
-              "record": "25승 3패 1무",
-              "country": "United States",
-              "country_ko": "미국"
+              "fighter_id": "renato-moicano",
+              "name_ko": "헤나토 모이카노",
+              "record": "21승 8패 1무",
+              "country": "Brazil",
+              "country_ko": "브라질"
             }
           ]
         },
@@ -2499,7 +2499,7 @@
           "ranked": [
             {
               "name": "Ian Machado Garry",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/ian-machado-garry",
+              "ufc_url": "https://www.ufc.com/athlete/ian-machado-garry",
               "rank": 1,
               "fighter_id": "ian-machado-garry",
               "name_ko": "이안 마샤두 개리",
@@ -2794,7 +2794,7 @@
             },
             {
               "name": "Bo Nickal",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/bo-nickal",
+              "ufc_url": "https://www.ufc.com/athlete/bo-nickal",
               "rank": 14,
               "fighter_id": "bo-nickal",
               "name_ko": "보 니컬",
@@ -3013,14 +3013,14 @@
               "country_ko": "러시아"
             },
             {
-              "name": "Sergei Pavlovich",
-              "ufc_url": "https://www.ufc.com/athlete/sergei-pavlovich",
+              "name": "Alex Pereira",
+              "ufc_url": "https://www.ufc.com/athlete/alex-pereira",
               "rank": 3,
-              "fighter_id": "sergei-pavlovich",
-              "name_ko": "세르게이 파블로비치",
-              "record": "21승 4패",
-              "country": "Russia",
-              "country_ko": "러시아"
+              "fighter_id": "alex-pereira",
+              "name_ko": "알렉스 페레이라",
+              "record": "13승 4패",
+              "country": "Brazil",
+              "country_ko": "브라질"
             },
             {
               "name": "Josh Hokit",
@@ -3033,9 +3033,19 @@
               "country_ko": "미국"
             },
             {
-              "name": "Curtis Blaydes",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/curtis-blaydes",
+              "name": "Sergei Pavlovich",
+              "ufc_url": "https://www.ufc.com/athlete/sergei-pavlovich",
               "rank": 5,
+              "fighter_id": "sergei-pavlovich",
+              "name_ko": "세르게이 파블로비치",
+              "record": "21승 4패",
+              "country": "Russia",
+              "country_ko": "러시아"
+            },
+            {
+              "name": "Curtis Blaydes",
+              "ufc_url": "https://www.ufc.com/athlete/curtis-blaydes",
+              "rank": 6,
               "fighter_id": "curtis-blaydes",
               "name_ko": "커티스 블레이즈",
               "record": "20승 6패",
@@ -3045,7 +3055,7 @@
             {
               "name": "Johnny Walker",
               "ufc_url": "https://www.ufc.com/athlete/johnny-walker",
-              "rank": 6,
+              "rank": 7,
               "fighter_id": "johnny-walker",
               "name_ko": "조니 워커",
               "record": "24승 10패",
@@ -3055,7 +3065,7 @@
             {
               "name": "Rizvan Kuniev",
               "ufc_url": "https://www.ufc.com/athlete/rizvan-kuniev",
-              "rank": 7,
+              "rank": 8,
               "fighter_id": "rizvan-kuniev",
               "name_ko": "리즈반 쿠니예프",
               "record": "14승 4패 1무",
@@ -3065,7 +3075,7 @@
             {
               "name": "Waldo Cortes Acosta",
               "ufc_url": "https://www.ufc.com/athlete/waldo-cortes-acosta",
-              "rank": 8,
+              "rank": 9,
               "fighter_id": "waldo-cortes-acosta",
               "name_ko": "왈도 코르테스-아코스타",
               "record": "17승 5패",
@@ -3075,7 +3085,7 @@
             {
               "name": "Vitor Petrino",
               "ufc_url": "https://www.ufc.com/athlete/vitor-petrino",
-              "rank": 9,
+              "rank": 10,
               "fighter_id": "vitor-petrino",
               "name_ko": "비토르 페트리노",
               "record": "15승 2패",
@@ -3085,7 +3095,7 @@
             {
               "name": "Serghei Spivac",
               "ufc_url": "https://www.ufc.com/athlete/serghei-spivac",
-              "rank": 10,
+              "rank": 11,
               "fighter_id": "serghei-spivac",
               "name_ko": "세르게이 스피박",
               "record": "18승 7패",
@@ -3094,8 +3104,8 @@
             },
             {
               "name": "Ante Delija",
-              "ufc_url": "https://www.ufc.com/athlete/ante-delija",
-              "rank": 11,
+              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/ante-delija",
+              "rank": 12,
               "fighter_id": "ante-delija",
               "name_ko": "안테 델리야",
               "record": "26승 8패",
@@ -3105,7 +3115,7 @@
             {
               "name": "Valter Walker",
               "ufc_url": "https://www.ufc.com/athlete/valter-walker",
-              "rank": 12,
+              "rank": 13,
               "fighter_id": "valter-walker",
               "name_ko": "발터 워커",
               "record": "16승 1패",
@@ -3115,7 +3125,7 @@
             {
               "name": "Tyrell Fortune",
               "ufc_url": "https://www.ufc.com/athlete/tyrell-fortune",
-              "rank": 13,
+              "rank": 14,
               "fighter_id": "tyrell-fortune",
               "name_ko": "타이렐 포춘",
               "record": "18승 4패",
@@ -3124,21 +3134,11 @@
             },
             {
               "name": "Derrick Lewis",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/derrick-lewis",
-              "rank": 14,
+              "ufc_url": "https://www.ufc.com/athlete/derrick-lewis",
+              "rank": 15,
               "fighter_id": "derrick-lewis",
               "name_ko": "데릭 루이스",
               "record": "29승 14패",
-              "country": "",
-              "country_ko": ""
-            },
-            {
-              "name": "Aleksandar Rakić",
-              "ufc_url": "https://www.ufc.com/athlete/aleksandar-rakic",
-              "rank": 15,
-              "fighter_id": "aleksandar-raki",
-              "name_ko": "알렉산다르 라키치",
-              "record": "15승 6패",
               "country": "",
               "country_ko": ""
             }
@@ -3169,7 +3169,7 @@
             },
             {
               "name": "Tatiana Suarez",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/tatiana-suarez",
+              "ufc_url": "https://www.ufc.com/athlete/tatiana-suarez",
               "rank": 2,
               "fighter_id": "tatiana-suarez",
               "name_ko": "타티아나 수아레스",
@@ -3268,24 +3268,24 @@
               "country_ko": ""
             },
             {
-              "name": "Amanda Ribas",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/amanda-ribas",
-              "rank": 12,
-              "fighter_id": "amanda-ribas",
-              "name_ko": "아만다 히바스",
-              "record": "13승 7패",
-              "country": "",
-              "country_ko": ""
-            },
-            {
               "name": "Piera Rodriguez",
               "ufc_url": "https://www.ufc.com/athlete/piera-rodriguez",
-              "rank": 13,
+              "rank": 12,
               "fighter_id": "piera-rodriguez",
               "name_ko": "피에라 로드리게스",
               "record": "13승 2패",
               "country": "Venezuela",
               "country_ko": "Venezuela"
+            },
+            {
+              "name": "Amanda Ribas",
+              "ufc_url": "https://www.ufc.com/athlete/amanda-ribas",
+              "rank": 13,
+              "fighter_id": "amanda-ribas",
+              "name_ko": "아만다 히바스",
+              "record": "13승 7패",
+              "country": "",
+              "country_ko": ""
             },
             {
               "name": "Angela Hill",
@@ -3314,7 +3314,7 @@
           "wc_en": "Women's Flyweight",
           "champion": {
             "name": "Natalia Silva",
-            "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/natalia-silva",
+            "ufc_url": "https://www.ufc.com/athlete/natalia-silva",
             "fighter_id": "nat-lia-silva",
             "name_ko": "나탈리아 실바",
             "record": "21승 5패 1무",
@@ -3344,7 +3344,7 @@
             },
             {
               "name": "Manon Fiorot",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/manon-fiorot",
+              "ufc_url": "https://www.ufc.com/athlete/manon-fiorot",
               "rank": 3,
               "fighter_id": "manon-fiorot",
               "name_ko": "마농 피오로",
@@ -3374,7 +3374,7 @@
             },
             {
               "name": "Rose Namajunas",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/rose-namajunas",
+              "ufc_url": "https://www.ufc.com/athlete/rose-namajunas",
               "rank": 6,
               "fighter_id": "rose-namajunas",
               "name_ko": "로즈 나마유나스",
@@ -3434,7 +3434,7 @@
             },
             {
               "name": "Casey O'Neill",
-              "ufc_url": "https://www.ufc.com/athlete/casey-oneill",
+              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/casey-oneill",
               "rank": 12,
               "fighter_id": "casey-o-neill",
               "name_ko": "케이시 오닐",
@@ -3444,7 +3444,7 @@
             },
             {
               "name": "Eduarda Moura",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/eduarda-moura",
+              "ufc_url": "https://www.ufc.com/athlete/eduarda-moura",
               "rank": 13,
               "fighter_id": "eduarda-moura",
               "name_ko": "에두아르다 모우라",
@@ -3454,7 +3454,7 @@
             },
             {
               "name": "Regina Tarin",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/regina-malpica-rivera",
+              "ufc_url": "https://www.ufc.com/athlete/regina-malpica-rivera",
               "rank": 14,
               "fighter_id": "regina-tarin",
               "name_ko": "레지나 타린",
@@ -3499,7 +3499,7 @@
             },
             {
               "name": "Joselyne Edwards",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/joselyne-edwards",
+              "ufc_url": "https://www.ufc.com/athlete/joselyne-edwards",
               "rank": 2,
               "fighter_id": "joselyne-edwards",
               "name_ko": "조슬린 에드워즈",
@@ -3510,7 +3510,7 @@
             {
               "name": "Julianna Peña",
               "ufc_url": "https://www.ufc.com/athlete/julianna-pena",
-              "rank": 2,
+              "rank": 3,
               "fighter_id": "julianna-pe-a",
               "name_ko": "줄리아나 페냐",
               "record": "13승 6패",
@@ -3558,9 +3558,19 @@
               "country_ko": ""
             },
             {
-              "name": "Raquel Pennington",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/raquel-pennington",
+              "name": "Michelle Montague",
+              "ufc_url": "https://www.ufc.com/athlete/michelle-montague",
               "rank": 8,
+              "fighter_id": "michelle-montague",
+              "name_ko": "미셸 몬태규",
+              "record": "9승 0패",
+              "country": "New Zealand",
+              "country_ko": "뉴질랜드"
+            },
+            {
+              "name": "Raquel Pennington",
+              "ufc_url": "https://www.ufc.com/athlete/raquel-pennington",
+              "rank": 9,
               "fighter_id": "raquel-pennington",
               "name_ko": "라켈 페닝턴",
               "record": "16승 10패",
@@ -3568,18 +3578,8 @@
               "country_ko": "미국"
             },
             {
-              "name": "Jacqueline Cavalcanti",
-              "ufc_url": "https://www.ufc.com/athlete/jacqueline-cavalcanti",
-              "rank": 9,
-              "fighter_id": "jacqueline-cavalcanti",
-              "name_ko": "자클린 카발칸티",
-              "record": "10승 3패",
-              "country": "Portugal",
-              "country_ko": "포르투갈"
-            },
-            {
               "name": "Karol Rosa",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/karol-rosa",
+              "ufc_url": "https://www.ufc.com/athlete/karol-rosa",
               "rank": 10,
               "fighter_id": "karol-rosa",
               "name_ko": "카롤 호자",
@@ -3588,14 +3588,14 @@
               "country_ko": "브라질"
             },
             {
-              "name": "Michelle Montague",
-              "ufc_url": "https://www.ufc.com/athlete/michelle-montague",
+              "name": "Jacqueline Cavalcanti",
+              "ufc_url": "https://www.ufc.com/athlete/jacqueline-cavalcanti",
               "rank": 11,
-              "fighter_id": "michelle-montague",
-              "name_ko": "미셸 몬태규",
-              "record": "9승 0패",
-              "country": "New Zealand",
-              "country_ko": "뉴질랜드"
+              "fighter_id": "jacqueline-cavalcanti",
+              "name_ko": "자클린 카발칸티",
+              "record": "10승 3패",
+              "country": "Portugal",
+              "country_ko": "포르투갈"
             },
             {
               "name": "Nora Cornolle",
@@ -3609,7 +3609,7 @@
             },
             {
               "name": "Alice Pereira",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/alice-pereira",
+              "ufc_url": "https://www.ufc.com/athlete/alice-pereira",
               "rank": 13,
               "fighter_id": "alice-pereira",
               "name_ko": "알리시 페레이라",
@@ -3640,7 +3640,7 @@
           ]
         }
       ],
-      "source_updated_label": "Last\n                      updated: Tuesday, Dec. 08"
+      "source_updated_label": "Last\n                      updated: Tuesday, Dec. 15"
     },
     "meta": {
       "divisions": [
@@ -3719,7 +3719,7 @@
             },
             {
               "name": "Amir Albazi",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/amir-albazi",
+              "ufc_url": "https://www.ufc.com/athlete/amir-albazi",
               "rank": 7,
               "fighter_id": "amir-albazi",
               "name_ko": "아미르 알바지",
@@ -3954,7 +3954,7 @@
             },
             {
               "name": "Marlon Vera",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/marlon-vera",
+              "ufc_url": "https://www.ufc.com/athlete/marlon-vera",
               "rank": 14,
               "fighter_id": "marlon-vera",
               "name_ko": "마를론 베라",
@@ -4069,7 +4069,7 @@
             },
             {
               "name": "Youssef Zalal",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/youssef-zalal",
+              "ufc_url": "https://www.ufc.com/athlete/youssef-zalal",
               "rank": 9,
               "fighter_id": "youssef-zalal",
               "name_ko": "유세프 잘랄",
@@ -4099,7 +4099,7 @@
             },
             {
               "name": "Steve Garcia",
-              "ufc_url": "https://www.ufc.com/athlete/steve-garcia",
+              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/steve-garcia",
               "rank": 12,
               "fighter_id": "steve-garcia",
               "name_ko": "스티브 가르시아",
@@ -4119,7 +4119,7 @@
             },
             {
               "name": "Patricio Pitbull",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/patricio-freire",
+              "ufc_url": "https://www.ufc.com/athlete/patricio-freire",
               "rank": 14,
               "fighter_id": "patricio-pitbull",
               "name_ko": "파트리시오 핏불",
@@ -4153,19 +4153,9 @@
           },
           "ranked": [
             {
-              "name": "Diego Lopes",
-              "ufc_url": "https://www.ufc.com/athlete/diego-lopes",
-              "rank": 1,
-              "fighter_id": "diego-lopes",
-              "name_ko": "디에고 로페스",
-              "record": "29승 8패",
-              "country": "Brazil",
-              "country_ko": "브라질"
-            },
-            {
               "name": "Ilia Topuria",
               "ufc_url": "https://www.ufc.com/athlete/ilia-topuria",
-              "rank": 2,
+              "rank": 1,
               "fighter_id": "ilia-topuria",
               "name_ko": "일리아 토푸리아",
               "record": "17승 1패",
@@ -4175,7 +4165,7 @@
             {
               "name": "Arman Tsarukyan",
               "ufc_url": "https://www.ufc.com/athlete/arman-tsarukyan",
-              "rank": 3,
+              "rank": 2,
               "fighter_id": "arman-tsarukyan",
               "name_ko": "아르만 사루키안",
               "record": "24승 3패",
@@ -4185,12 +4175,22 @@
             {
               "name": "Max Holloway",
               "ufc_url": "https://www.ufc.com/athlete/max-holloway",
-              "rank": 4,
+              "rank": 3,
               "fighter_id": "max-holloway",
               "name_ko": "맥스 할로웨이",
               "record": "27승 9패",
               "country": "United States",
               "country_ko": "미국"
+            },
+            {
+              "name": "Diego Lopes",
+              "ufc_url": "https://www.ufc.com/athlete/diego-lopes",
+              "rank": 4,
+              "fighter_id": "diego-lopes",
+              "name_ko": "디에고 로페스",
+              "record": "29승 8패",
+              "country": "Brazil",
+              "country_ko": "브라질"
             },
             {
               "name": "Charles Oliveira",
@@ -4244,7 +4244,7 @@
             },
             {
               "name": "Mateusz Gamrot",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/mateusz-gamrot",
+              "ufc_url": "https://www.ufc.com/athlete/mateusz-gamrot",
               "rank": 10,
               "fighter_id": "mateusz-gamrot",
               "name_ko": "마테우시 감로트",
@@ -4264,7 +4264,7 @@
             },
             {
               "name": "Grant Dawson",
-              "ufc_url": "https://www.ufc.com/athlete/grant-dawson",
+              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/grant-dawson",
               "rank": 12,
               "fighter_id": "grant-dawson",
               "name_ko": "그랜트 도슨",
@@ -4309,7 +4309,7 @@
           "wc_en": "Welterweight",
           "champion": {
             "name": "Islam Makhachev",
-            "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/islam-makhachev",
+            "ufc_url": "https://www.ufc.com/athlete/islam-makhachev",
             "fighter_id": "islam-makhachev",
             "name_ko": "이슬람 마카체프",
             "record": "29승 1패",
@@ -4484,7 +4484,7 @@
           "ranked": [
             {
               "name": "Khamzat Chimaev",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/khamzat-chimaev",
+              "ufc_url": "https://www.ufc.com/athlete/khamzat-chimaev",
               "rank": 1,
               "fighter_id": "khamzat-chimaev",
               "name_ko": "함자트 치마예프",
@@ -4554,7 +4554,7 @@
             },
             {
               "name": "Anthony Hernandez",
-              "ufc_url": "https://www.ufc.com/athlete/anthony-hernandez",
+              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/anthony-hernandez",
               "rank": 8,
               "fighter_id": "anthony-hernandez",
               "name_ko": "안소니 에르난데스",
@@ -4564,7 +4564,7 @@
             },
             {
               "name": "Ikram Aliskerov",
-              "ufc_url": "https://www.ufc.com/athlete/ikram-aliskerov",
+              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/ikram-aliskerov",
               "rank": 9,
               "fighter_id": "ikram-aliskerov",
               "name_ko": "이크람 알리스케로프",
@@ -4604,7 +4604,7 @@
             },
             {
               "name": "Bo Nickal",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/bo-nickal",
+              "ufc_url": "https://www.ufc.com/athlete/bo-nickal",
               "rank": 13,
               "fighter_id": "bo-nickal",
               "name_ko": "보 니컬",
@@ -4789,7 +4789,7 @@
             },
             {
               "name": "Modestas Bukauskas",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/modestas-bukauskas",
+              "ufc_url": "https://www.ufc.com/athlete/modestas-bukauskas",
               "rank": 15,
               "fighter_id": "modestas-bukauskas",
               "name_ko": "모데스타스 부카우스카스",
@@ -4914,7 +4914,7 @@
             },
             {
               "name": "Valter Walker",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/valter-walker",
+              "ufc_url": "https://www.ufc.com/athlete/valter-walker",
               "rank": 11,
               "fighter_id": "valter-walker",
               "name_ko": "발터 워커",
@@ -5134,7 +5134,7 @@
           "wc_en": "Women's Flyweight",
           "champion": {
             "name": "Natalia Silva",
-            "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/natalia-silva",
+            "ufc_url": "https://www.ufc.com/athlete/natalia-silva",
             "fighter_id": "nat-lia-silva",
             "name_ko": "나탈리아 실바",
             "record": "21승 5패 1무",
@@ -5144,7 +5144,7 @@
           "ranked": [
             {
               "name": "Valentina Shevchenko",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/valentina-shevchenko",
+              "ufc_url": "https://www.ufc.com/athlete/valentina-shevchenko",
               "rank": 1,
               "fighter_id": "valentina-shevchenko",
               "name_ko": "발렌티나 셰브첸코",
@@ -5154,7 +5154,7 @@
             },
             {
               "name": "Alexa Grasso",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/alexa-grasso",
+              "ufc_url": "https://www.ufc.com/athlete/alexa-grasso",
               "rank": 2,
               "fighter_id": "alexa-grasso",
               "name_ko": "알렉사 그라소",
@@ -5174,7 +5174,7 @@
             },
             {
               "name": "Manon Fiorot",
-              "ufc_url": "https://www.ufc.com/athlete/manon-fiorot",
+              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/manon-fiorot",
               "rank": 4,
               "fighter_id": "manon-fiorot",
               "name_ko": "마농 피오로",
@@ -5184,7 +5184,7 @@
             },
             {
               "name": "Erin Blanchfield",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/erin-blanchfield",
+              "ufc_url": "https://www.ufc.com/athlete/erin-blanchfield",
               "rank": 5,
               "fighter_id": "erin-blanchfield",
               "name_ko": "에린 블랜치필드",
@@ -5319,7 +5319,7 @@
             },
             {
               "name": "Ailin Perez",
-              "ufc_url": "https://www.ufc.com/athlete/ailin-perez",
+              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/ailin-perez",
               "rank": 2,
               "fighter_id": "ail-n-p-rez",
               "name_ko": "아일린 페레스",
@@ -5329,7 +5329,7 @@
             },
             {
               "name": "Luana Santos",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/luana-santos",
+              "ufc_url": "https://www.ufc.com/athlete/luana-santos",
               "rank": 3,
               "fighter_id": "luana-santos",
               "name_ko": "루아나 산토스",
