@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T10:41:09+09:00",
+  "generated_at": "2026-12-17T15:02:00+09:00",
   "source": "UFC 공식 미디어 랭킹 · Meta 랭킹",
   "source_url": "https://www.ufc.com/rankings",
   "division_count": 11,
@@ -129,16 +129,6 @@
           "country_ko": ""
         },
         {
-          "name": "Sumudaerji",
-          "ufc_url": "https://www.ufc.com/athlete/su-mudaerji",
-          "rank": 12,
-          "fighter_id": "su-mudaerji",
-          "name_ko": "수무다얼지",
-          "record": "20승 7패",
-          "country": "China",
-          "country_ko": "중국"
-        },
-        {
           "name": "Steve Erceg",
           "ufc_url": "https://www.ufc.com/athlete/steve-erceg",
           "rank": 12,
@@ -147,6 +137,16 @@
           "record": "14승 5패",
           "country": "Australia",
           "country_ko": "호주"
+        },
+        {
+          "name": "Sumudaerji",
+          "ufc_url": "https://www.ufc.com/athlete/su-mudaerji",
+          "rank": 12,
+          "fighter_id": "su-mudaerji",
+          "name_ko": "수무다얼지",
+          "record": "20승 7패",
+          "country": "China",
+          "country_ko": "중국"
         },
         {
           "name": "Charles Johnson",
@@ -349,16 +349,6 @@
       },
       "ranked": [
         {
-          "name": "Movsar Evloev",
-          "ufc_url": "https://www.ufc.com/athlete/movsar-evloev",
-          "rank": 1,
-          "fighter_id": "movsar-evloev",
-          "name_ko": "모브사르 에블로예프",
-          "record": "20승 1패",
-          "country": "Russia",
-          "country_ko": "러시아"
-        },
-        {
           "name": "Diego Lopes",
           "ufc_url": "https://www.ufc.com/athlete/diego-lopes",
           "rank": 1,
@@ -367,6 +357,16 @@
           "record": "29승 8패",
           "country": "Brazil",
           "country_ko": "브라질"
+        },
+        {
+          "name": "Movsar Evloev",
+          "ufc_url": "https://www.ufc.com/athlete/movsar-evloev",
+          "rank": 1,
+          "fighter_id": "movsar-evloev",
+          "name_ko": "모브사르 에블로예프",
+          "record": "20승 1패",
+          "country": "Russia",
+          "country_ko": "러시아"
         },
         {
           "name": "Lerone Murphy",
@@ -1948,16 +1948,6 @@
               "country_ko": ""
             },
             {
-              "name": "Sumudaerji",
-              "ufc_url": "https://www.ufc.com/athlete/su-mudaerji",
-              "rank": 12,
-              "fighter_id": "su-mudaerji",
-              "name_ko": "수무다얼지",
-              "record": "20승 7패",
-              "country": "China",
-              "country_ko": "중국"
-            },
-            {
               "name": "Steve Erceg",
               "ufc_url": "https://www.ufc.com/athlete/steve-erceg",
               "rank": 12,
@@ -1966,6 +1956,16 @@
               "record": "14승 5패",
               "country": "Australia",
               "country_ko": "호주"
+            },
+            {
+              "name": "Sumudaerji",
+              "ufc_url": "https://www.ufc.com/athlete/su-mudaerji",
+              "rank": 12,
+              "fighter_id": "su-mudaerji",
+              "name_ko": "수무다얼지",
+              "record": "20승 7패",
+              "country": "China",
+              "country_ko": "중국"
             },
             {
               "name": "Charles Johnson",
@@ -2168,16 +2168,6 @@
           },
           "ranked": [
             {
-              "name": "Movsar Evloev",
-              "ufc_url": "https://www.ufc.com/athlete/movsar-evloev",
-              "rank": 1,
-              "fighter_id": "movsar-evloev",
-              "name_ko": "모브사르 에블로예프",
-              "record": "20승 1패",
-              "country": "Russia",
-              "country_ko": "러시아"
-            },
-            {
               "name": "Diego Lopes",
               "ufc_url": "https://www.ufc.com/athlete/diego-lopes",
               "rank": 1,
@@ -2186,6 +2176,16 @@
               "record": "29승 8패",
               "country": "Brazil",
               "country_ko": "브라질"
+            },
+            {
+              "name": "Movsar Evloev",
+              "ufc_url": "https://www.ufc.com/athlete/movsar-evloev",
+              "rank": 1,
+              "fighter_id": "movsar-evloev",
+              "name_ko": "모브사르 에블로예프",
+              "record": "20승 1패",
+              "country": "Russia",
+              "country_ko": "러시아"
             },
             {
               "name": "Lerone Murphy",
@@ -3669,7 +3669,7 @@
             },
             {
               "name": "Alexandre Pantoja",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/alexandre-pantoja",
+              "ufc_url": "https://www.ufc.com/athlete/alexandre-pantoja",
               "rank": 2,
               "fighter_id": "alexandre-pantoja",
               "name_ko": "알렉산드레 판토자",
@@ -3779,7 +3779,7 @@
             },
             {
               "name": "Imanol Rodriguez",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/imanol-rodriguez",
+              "ufc_url": "https://www.ufc.com/athlete/imanol-rodriguez",
               "rank": 13,
               "fighter_id": "imanol-rodriguez",
               "name_ko": "이마놀 로드리게스",
@@ -3924,7 +3924,7 @@
             },
             {
               "name": "Montel Jackson",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/montel-jackson",
+              "ufc_url": "https://www.ufc.com/athlete/montel-jackson",
               "rank": 11,
               "fighter_id": "montel-jackson",
               "name_ko": "몬텔 잭슨",
@@ -3934,7 +3934,7 @@
             },
             {
               "name": "Aiemann Zahabi",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/aiemann-zahabi",
+              "ufc_url": "https://www.ufc.com/athlete/aiemann-zahabi",
               "rank": 12,
               "fighter_id": "aiemann-zahabi",
               "name_ko": "아이만 자하비",
@@ -4099,7 +4099,7 @@
             },
             {
               "name": "Steve Garcia",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/steve-garcia",
+              "ufc_url": "https://www.ufc.com/athlete/steve-garcia",
               "rank": 12,
               "fighter_id": "steve-garcia",
               "name_ko": "스티브 가르시아",
@@ -4449,7 +4449,7 @@
             },
             {
               "name": "Jacobe Smith",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/jacobe-smith",
+              "ufc_url": "https://www.ufc.com/athlete/jacobe-smith",
               "rank": 14,
               "fighter_id": "jacobe-smith",
               "name_ko": "자코비 스미스",
@@ -4759,7 +4759,7 @@
             },
             {
               "name": "Muhammad Saidov",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/muhammad-said",
+              "ufc_url": "https://www.ufc.com/athlete/muhammad-said",
               "rank": 12,
               "fighter_id": "muhammad-saidov",
               "name_ko": "무하마드 사이도프",
@@ -4789,7 +4789,7 @@
             },
             {
               "name": "Modestas Bukauskas",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/modestas-bukauskas",
+              "ufc_url": "https://www.ufc.com/athlete/modestas-bukauskas",
               "rank": 15,
               "fighter_id": "modestas-bukauskas",
               "name_ko": "모데스타스 부카우스카스",
@@ -4934,7 +4934,7 @@
             },
             {
               "name": "Brando Peričić",
-              "ufc_url": "https://www.ufc.com/index%2Ephp/athlete/brando-pericic",
+              "ufc_url": "https://www.ufc.com/athlete/brando-pericic",
               "rank": 13,
               "fighter_id": "brando-peri-i",
               "name_ko": "브란도 페리치치",
