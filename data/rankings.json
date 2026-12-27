@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T06:58:51+09:00",
+  "generated_at": "2026-12-27T09:19:11+09:00",
   "source": "UFC 공식 미디어 랭킹 · Meta 랭킹",
   "source_url": "https://www.ufc.com/rankings",
   "division_count": 11,
@@ -294,16 +294,6 @@
           "country_ko": "에콰도르"
         },
         {
-          "name": "Deiveson Figueiredo",
-          "ufc_url": "https://www.ufc.com/athlete/deiveson-figueiredo",
-          "rank": 12,
-          "fighter_id": "deiveson-figueiredo",
-          "name_ko": "데이베손 피게이레두",
-          "record": "25승 8패 1무",
-          "country": "Brazil",
-          "country_ko": "브라질"
-        },
-        {
           "name": "Marcus McGhee",
           "ufc_url": "https://www.ufc.com/athlete/marcus-mcghee",
           "rank": 12,
@@ -312,6 +302,16 @@
           "record": "12승 2패",
           "country": "United States",
           "country_ko": "미국"
+        },
+        {
+          "name": "Deiveson Figueiredo",
+          "ufc_url": "https://www.ufc.com/athlete/deiveson-figueiredo",
+          "rank": 12,
+          "fighter_id": "deiveson-figueiredo",
+          "name_ko": "데이베손 피게이레두",
+          "record": "25승 8패 1무",
+          "country": "Brazil",
+          "country_ko": "브라질"
         },
         {
           "name": "Raoni Barcelos",
@@ -534,22 +534,22 @@
           "country_ko": "아르메니아"
         },
         {
-          "name": "Charles Oliveira",
-          "ufc_url": "https://www.ufc.com/athlete/charles-oliveira",
+          "name": "Diego Lopes",
+          "ufc_url": "https://www.ufc.com/athlete/diego-lopes",
           "rank": 3,
-          "fighter_id": "charles-oliveira",
-          "name_ko": "찰스 올리베이라",
-          "record": "37승 12패",
+          "fighter_id": "diego-lopes",
+          "name_ko": "디에고 로페스",
+          "record": "29승 8패",
           "country": "Brazil",
           "country_ko": "브라질"
         },
         {
-          "name": "Diego Lopes",
-          "ufc_url": "https://www.ufc.com/athlete/diego-lopes",
+          "name": "Charles Oliveira",
+          "ufc_url": "https://www.ufc.com/athlete/charles-oliveira",
           "rank": 4,
-          "fighter_id": "diego-lopes",
-          "name_ko": "디에고 로페스",
-          "record": "29승 8패",
+          "fighter_id": "charles-oliveira",
+          "name_ko": "찰스 올리베이라",
+          "record": "37승 12패",
           "country": "Brazil",
           "country_ko": "브라질"
         },
@@ -2113,16 +2113,6 @@
               "country_ko": "에콰도르"
             },
             {
-              "name": "Deiveson Figueiredo",
-              "ufc_url": "https://www.ufc.com/athlete/deiveson-figueiredo",
-              "rank": 12,
-              "fighter_id": "deiveson-figueiredo",
-              "name_ko": "데이베손 피게이레두",
-              "record": "25승 8패 1무",
-              "country": "Brazil",
-              "country_ko": "브라질"
-            },
-            {
               "name": "Marcus McGhee",
               "ufc_url": "https://www.ufc.com/athlete/marcus-mcghee",
               "rank": 12,
@@ -2131,6 +2121,16 @@
               "record": "12승 2패",
               "country": "United States",
               "country_ko": "미국"
+            },
+            {
+              "name": "Deiveson Figueiredo",
+              "ufc_url": "https://www.ufc.com/athlete/deiveson-figueiredo",
+              "rank": 12,
+              "fighter_id": "deiveson-figueiredo",
+              "name_ko": "데이베손 피게이레두",
+              "record": "25승 8패 1무",
+              "country": "Brazil",
+              "country_ko": "브라질"
             },
             {
               "name": "Raoni Barcelos",
@@ -2353,22 +2353,22 @@
               "country_ko": "아르메니아"
             },
             {
-              "name": "Charles Oliveira",
-              "ufc_url": "https://www.ufc.com/athlete/charles-oliveira",
+              "name": "Diego Lopes",
+              "ufc_url": "https://www.ufc.com/athlete/diego-lopes",
               "rank": 3,
-              "fighter_id": "charles-oliveira",
-              "name_ko": "찰스 올리베이라",
-              "record": "37승 12패",
+              "fighter_id": "diego-lopes",
+              "name_ko": "디에고 로페스",
+              "record": "29승 8패",
               "country": "Brazil",
               "country_ko": "브라질"
             },
             {
-              "name": "Diego Lopes",
-              "ufc_url": "https://www.ufc.com/athlete/diego-lopes",
+              "name": "Charles Oliveira",
+              "ufc_url": "https://www.ufc.com/athlete/charles-oliveira",
               "rank": 4,
-              "fighter_id": "diego-lopes",
-              "name_ko": "디에고 로페스",
-              "record": "29승 8패",
+              "fighter_id": "charles-oliveira",
+              "name_ko": "찰스 올리베이라",
+              "record": "37승 12패",
               "country": "Brazil",
               "country_ko": "브라질"
             },
