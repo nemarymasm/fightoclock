@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T16:18:59+09:00",
+  "generated_at": "2026-12-30T05:05:37+09:00",
   "source": "UFC 공식 일정 · The Odds API · 공개 MMA 커뮤니티",
   "events": {
     "ufc-fight-night-medi-vs-rodriguez": {
@@ -290,7 +290,7 @@
       "schedule": {
         "label": "한국시간 1월 24일(일) 오전 10시",
         "main_card": "한국시간 1월 24일(일) 오전 10시",
-        "bout_count": 12,
+        "bout_count": 13,
         "source": "https://www.ufc.com/event/ufc-fight-night-january-23-2027",
         "main_event_estimate": "오전 10:20",
         "main_event_window": "오전 10:10–10:40",
@@ -344,6 +344,16 @@
       },
       "viewing_hook": "션 스트릭랜드 대 나수르딘 이마보프",
       "thesis": "션 스트릭랜드 대 나수르딘 이마보프"
+    },
+    "ufc-fight-night-fiziev-vs-ribovics": {
+      "schedule": {
+        "label": "한국시간 2월 28일(일) 오전 10시",
+        "main_card": "한국시간 2월 28일(일) 오전 10시",
+        "bout_count": 1,
+        "source": "https://www.ufc.com/event/ufc-fight-night-february-27-2027"
+      },
+      "viewing_hook": "라파엘 피지에프 대 에스테반 리보빅스",
+      "thesis": "라파엘 피지에프 대 에스테반 리보빅스"
     }
   }
 }
